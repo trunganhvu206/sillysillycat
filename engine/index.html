@@ -251,6 +251,7 @@ window.renderFrame=(T)=>{
  if(OV.hearts!==undefined){const ht=OV.hearts;for(let i=0;i<4;i++){const p=((ht*0.6+i*0.27)%1);heart(W*0.5+Math.sin(i*2.1+ht*2)*170+ (i-1.5)*90,H*0.36-p*380,26+i*4,Math.sin(p*Math.PI));}}
  // vignette
  const vg=ctx.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.7);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,0.35)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
+ if(globalThis.epOverlay)globalThis.epOverlay(ctx,T,si,t,sc);
  caption(sc,t);
  ctx.restore();
  return out.toDataURL('image/jpeg',0.92);
