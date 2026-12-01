@@ -1,0 +1,12 @@
+# EP1 sound effects. Available: add(sig, t, gain), S(i)=scene start, ct(i, word)=caption time of a word in scene i,
+# TL (timeline), sounds: boom() whoosh(d) thud(d) crash() pop() squeak() trickle(d) purr(d); np, sf, BUILD (build dir)
+add(boom(), S(1) + ct(1, "violence.") - 0.05, 0.9)
+add(whoosh(0.3), S(3) + 0.3, 0.3)
+add(whoosh(), S(4) + 0.4, 0.6); add(thud(0.25), S(4) + 1.15, 0.6)
+for x in np.arange(0.2, ct(6, "tighter.") - 0.25, 0.18): add(thud(0.08), S(6) + x, 0.25)
+add(squeak(), S(6) + ct(6, "tighter.") - 0.15, 0.7)
+add(trickle(), S(7) + ct(7, "pee"), 0.35)
+add(pop(), S(7) + ct(7, "Genius!"), 0.5)
+add(whoosh(0.5), S(8) + 0.15, 0.6); add(thud(0.2), S(8) + 1.6, 0.4)
+o9 = max(0, ct(9, "the") - 0.35); add(thud(0.2), S(9) + o9 + 0.35, 0.4); add(crash(), S(9) + o9 + 1.4, 0.9)
+add(purr(), S(10) + 0.2, 0.5)

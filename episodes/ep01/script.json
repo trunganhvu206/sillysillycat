@@ -1,0 +1,25 @@
+{
+ "title": "So You're a Cat… at 3 AM 😼 #shorts",
+ "voice": "am_liam",
+ "speed": 1.12,
+ "pronounce": {"3 AM": "3 a.m."},
+ "highlight": ["violence.", "slowly.", "look.", "grabs", "tight.", "escape.", "tighter.", "pee", "run.", "floor."],
+ "beat_mute": [[1, 1.7, 2.9]],
+ "clips": {"scream": {"text": "AAAAAAAAAAAH!", "voice": "am_adam", "speed": 0.75}},
+ "scenes": [
+  {"segs": [["So you're a cat.", 0, 0.75]]},
+  {"segs": [["It's 3 AM in the morning.", 0, 0.7], ["You choose violence.", 0, 0.65]]},
+  {"segs": [["So you push the cup slowly.", 0, 0.75]], "extra": 0.3},
+  {"segs": [["But the human wakes up", 0, 0.55], ["and gives you the look.", 0, 0.8]]},
+  {"segs": [["Then he grabs you and drags you into bed.", 0, 0.8]], "extra": 0.2},
+  {"segs": [["Now he's spooning you tight.", 0, 0.8]]},
+  {"segs": [["So you try to escape.", 0, 0.65], ["But he just holds you tighter.", 0, 0.8]]},
+  {"segs": [["So you pee on the bed.", 0, 0.2], {"clip": "scream", "gap": 0.12}, ["Genius!", 1, 0.8]]},
+  {"segs": [["He lets go, and you run.", 0, 0.7]], "extra": 0.5},
+  {"segs": [["And finally,", 0, 0.5], ["the cup hits the floor.", 0, 0.65]], "extra": 0.3},
+  {"segs": [["Much better.", 1, 1.3]], "extra": 0.3}
+ ],
+ "caption": "It's 3 AM. You choose violence. The human chooses cuddles. Only one of you wins. 🐈☕\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #brainrot #3danimation #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #brainrot #3danimation #catreels"
+}
