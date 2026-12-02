@@ -28,7 +28,7 @@ const looseBooks = []; { const cols = [0xe0505a, 0x4a90d9, 0xf2c14e, 0x5cb85c, 0
 // cat expressions: open mouth + tear
 const catMouth = mesh(new THREE.SphereGeometry(0.05, 16, 12), M(0x3a1010, { roughness: 0.5 }), 0, -0.1, 0.262, cat.head); catMouth.scale.set(1, 1.2, 0.4);
 const catTear = mesh(new THREE.SphereGeometry(0.026, 12, 8), new THREE.MeshStandardMaterial({ color: 0x7cc8ff, roughness: 0.05, transparent: true, opacity: 0.9 }), 0.12, -0.02, 0.25, cat.head);
-function shock(t, t0) { if (t < t0) return; cat.eyes.forEach(e => e.scale.setScalar(1.65)); catMouth.visible = true; catMouth.scale.set(1.2, 1.6, 0.4); if (t - t0 < 0.7) OV.shock = t - t0; }
+function shock(t, t0) { if (t < t0) return; cat.eyes.forEach(e => e.scale.setScalar(1.65)); catMouth.visible = true; catMouth.scale.set(1.2, 1.6, 0.4); }
 function cry(t, t0) { if (t < t0) return; catTear.visible = true; catTear.position.y = -0.02 - Math.min(0.12, (t - t0) * 0.12); cat.eyes.forEach(e => e.scale.set(1.3, 1.1, 1)); cat.head.rotation.z = Math.sin(t * 30) * 0.03; }
 // floor lamp: gather the engine's lamp pieces under a pivot so it can fall over
 const lampPivot = new THREE.Group(); lampPivot.position.set(-0.45, 0, -3.4); scene.add(lampPivot);
@@ -212,7 +212,7 @@ S.push((t, D) => {
 // 10 Right next to your bowl. With the food bag under his pillow. (grrr 4, max anger)
 S.push((t, D, sc) => {
   aftermath(); floorBed(); kibbleCount(0);
-  const tw = ct(sc, 'With'), tg = ct(sc, 'pillow!') + 0.25;
+  const tw = ct(sc, 'With'), tg = ct(sc, 'pillow.') + 0.25;
   cat.g.position.set(0.25, 0, -1.3); cat.g.rotation.set(0, 0.9, 0);
   if (t < tw) { OV.zzz = 'human'; cat.visible = false; cat.g.visible = false; setCam(V(-0.75, 1.15, 0.2), V(0.55, 0.2, -0.75), 48); return; }
   if (t < tg - 1.3) { OV.zzz = 'human'; cat.g.visible = false; setCam(vl(V(-0.6, 0.5, -0.35), V(-0.35, 0.4, -0.5), eio(seg(t, tw, tg))), V(0.8, 0.12, -1.0), 50); return; }
@@ -228,7 +228,7 @@ S.push((t, D) => {
   setCam(vl(V(-0.35, 3.0, -1.2), V(-0.8, 2.6, -1.65), eio(seg(t, 0, D))), CLOCK_BED, 50);
 });
 
-// ---------- 2D overlays: "MEOW!" and "Z z z"
+// ---------- 2D overlays: "MEOW" and "Z z z"
 function toScreen(p) { const v = p.clone().project(cam); return [(v.x + 1) / 2 * 1080, (1 - v.y) / 2 * 1920]; }
 globalThis.epOverlay = (ctx, T, si, t) => {
   ctx.save(); ctx.textAlign = 'center'; ctx.lineJoin = 'round';
@@ -243,7 +243,7 @@ globalThis.epOverlay = (ctx, T, si, t) => {
     cat.g.updateMatrixWorld(true); const [x, y] = toScreen(cat.head.getWorldPosition(V()));
     const s = OV.meow.s * (1 + Math.abs(Math.sin(t * 9)) * 0.2);
     ctx.save(); ctx.translate(Math.min(640, Math.max(300, x + 60)), y - 230); ctx.scale(s, s); ctx.rotate(-0.15);
-    ctx.font = '700 110px Pop'; ctx.lineWidth = 18; ctx.strokeStyle = '#111'; ctx.strokeText('MEOW!', 0, 0); ctx.fillStyle = '#fff'; ctx.fillText('MEOW!', 0, 0); ctx.restore();
+    ctx.font = '700 110px Pop'; ctx.lineWidth = 18; ctx.strokeStyle = '#111'; ctx.strokeText('MEOW', 0, 0); ctx.fillStyle = '#fff'; ctx.fillText('MEOW', 0, 0); ctx.restore();
   }
   if (OV.shock !== undefined) {
     cat.g.updateMatrixWorld(true); const [x, y] = toScreen(cat.head.getWorldPosition(V()));

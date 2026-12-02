@@ -2,7 +2,9 @@
  "title": "So You're a Cat… at 5 AM 🍽️😼 #shorts",
  "voice": "am_adam",
  "speed": 1.12,
- "pronounce": {},
+ "pronounce": {
+  "5 a.m.": "5am"
+ },
  "highlight": [
   "starving.",
   "wake",
@@ -84,7 +86,7 @@
    "segs": [
     [
      "And he",
-     2,
+     0,
      0.02
     ],
     {
@@ -92,8 +94,8 @@
      "gap": 0.02
     },
     [
-     "pulls the blanket over his head!",
-     2,
+     "pulls the blanket over his head.",
+     0,
      0.6
     ]
    ]
@@ -112,7 +114,7 @@
    "segs": [
     [
      "And he",
-     2,
+     0,
      0.02
     ],
     {
@@ -120,13 +122,13 @@
      "gap": 0.02
     },
     [
-     "catches it?!",
-     2,
+     "catches it?",
+     0,
      0.25
     ],
     [
-     "With his eyes closed?!",
-     2,
+     "With his eyes closed?",
+     0,
      0.6
     ]
    ]
@@ -144,13 +146,13 @@
   {
    "segs": [
     [
-     "And he rolls over?!",
-     2,
+     "And he rolls over?",
+     0,
      0.25
     ],
     [
-     "Now you're the pillow!",
-     2,
+     "Now you're the pillow.",
+     0,
      0.6
     ]
    ]
@@ -173,8 +175,8 @@
      0.5
     ],
     [
-     "And he doesn't even wake up!",
-     2,
+     "And he doesn't even wake up.",
+     0,
      0.5
     ]
    ],
@@ -183,8 +185,8 @@
   {
    "segs": [
     [
-     "He just moves to the floor!",
-     2,
+     "He just moves to the floor.",
+     0,
      0.4
     ]
    ]
@@ -192,13 +194,13 @@
   {
    "segs": [
     [
-     "Next to your bowl!",
-     2,
+     "Next to your bowl.",
+     0,
      0.3
     ],
     [
-     "With the food bag under his pillow!",
-     2,
+     "With the food bag under his pillow.",
+     0,
      0.8
     ]
    ]
