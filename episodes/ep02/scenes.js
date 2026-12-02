@@ -162,7 +162,7 @@ S.push((t, D, sc) => {
   if (t < tFeed - 0.1) {
     const up = back(seg(t, 0.05, 0.5)); human.top.rotation.x = lerp(-Math.PI / 2 + 0.08, -0.05, up);
     human.eyes.forEach(e => e.scale.setScalar(1.4)); human.mouth.scale.set(0.8, 3.5, 1);
-    setCam(V(-0.6, 2.1, -1.2), V(-1.7, 1.6, -2.4), 48); return;
+    setCam(V(0.4, 2.3, 0.4), V(-1.6, 1.55, -2.4), 48); return;
   }
   catOnRug(); cat.eyes.forEach(e => e.scale.setScalar(1.4)); cat.head.rotation.x = 0.25;
   kibbleCount(Math.floor(seg(t, tFeed, tFeed + 0.8) * 16));
