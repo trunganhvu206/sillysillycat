@@ -21,7 +21,10 @@
   "floor!",
   "bowl!",
   "food",
-  "5"
+  "5",
+  "drop",
+  "wake",
+  "moves"
  ],
  "beat_mute": [],
  "clips": {
@@ -117,12 +120,12 @@
      "gap": 0.02
     },
     [
-     "catches it!",
+     "catches it?!",
      2,
      0.25
     ],
     [
-     "With his eyes closed!",
+     "With his eyes closed?!",
      2,
      0.6
     ]
@@ -141,7 +144,7 @@
   {
    "segs": [
     [
-     "And he rolls over!",
+     "And he rolls over?!",
      2,
      0.25
     ],
@@ -155,7 +158,7 @@
   {
    "segs": [
     [
-     "So you take out the lamp.",
+     "So you drop the lamp on him.",
      0,
      0.3
     ],
@@ -167,15 +170,20 @@
     [
      "The entire bookshelf.",
      0,
-     0.55
+     0.5
+    ],
+    [
+     "And he doesn't even wake up!",
+     2,
+     0.5
     ]
    ],
-   "extra": 0.4
+   "extra": 0.3
   },
   {
    "segs": [
     [
-     "And now he sleeps on the floor!",
+     "He just moves to the floor!",
      2,
      0.4
     ]
