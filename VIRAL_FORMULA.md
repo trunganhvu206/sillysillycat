@@ -17,6 +17,22 @@ Built from (a) 7 reference videos Tranh sent (Dale ×2, Little Timmy, shower war
 4. **Payoff (last 3 s):** "Much better." with the cat smug or content. Where possible the ending visually resets to the opening (loop).
 5. **Relatable truth:** every episode is built on something real cat owners recognise (3 a.m. chaos, cucumbers, vet day, boxes, keyboard walking). That's what makes people **send it to a friend**.
 
+## Script structure — learned from the full transcripts (READ BEFORE WRITING ANY SCRIPT)
+The Dale videos (both) and the "shower war" video are not "a sequence of events". They are an **arms race**:
+
+1. **Line 1 = one simple, relatable want** (≤6 words): "You just wanna sleep." / "You just want breakfast."
+2. **Line 2 = the obstacle / antagonist**, ideally a recurring named character (like Dale): "But Dale keeps sneaking into your house to sleep with you."
+3. **Escalation loop, 4–6 rounds.** Every round has exactly three beats:
+   - **So you <solution>.** Each solution is bigger and more absurd than the last (fence → barbed wire → brick wall → stone walls → towers with guards).
+   - **Sarcastic reaction**, said right after the solution and *before* it fails: "Genius!" / "Clever." / "Perfect!" / "Much better."
+   - **But / Except <antagonist beats it> in one concrete, visual, surprising way** ("throws a blanket over the spikes", "brings a ladder", "doesn't skip leg day").
+4. **Resolution:** the most extreme solution finally works ("Now you finally sleep in peace."), or an ironic twist where the antagonist didn't even notice ("That was so romantic. Let's do it every day.").
+5. **Loop:** the last line repeats the first line so the video flows straight back into itself.
+
+Rules: short sentences (4–10 words); every "So you…" must be a reaction to the previous "But…"; never "then this happened, then that happened"; counters must be things we can *show*. Little Timmy variant: third-person horror setup, escalating creepiness, twist that flips who is scary, last line = first line.
+
+EP1 roughly followed this. The first EP2 (cucumber, linear chain of events) did not, and Tranh rejected it.
+
 ## Delivery rules (from Tranh's feedback, don't break these)
 - Voice: Kokoro **am_liam**, speed ~1.12. No pitch shifting or voice blending (sounded robotic and "creepy").
 - Each sentence spoken in one breath. Pause ~0.5–0.8 s between phrases (Tranh's own reading), ~0.4 s after punch lines. Don't add extra pauses before "Genius!".
