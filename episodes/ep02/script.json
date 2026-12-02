@@ -6,19 +6,21 @@
  "highlight": [
   "starving.",
   "wake",
-  "ear.",
+  "meow.",
+  "blanket",
+  "louder.",
   "earplugs.",
-  "glass",
+  "water",
   "catches",
-  "eyes.",
+  "closed.",
   "face.",
   "pillow.",
   "lamp.",
   "clock.",
   "bookshelf.",
-  "feeds",
-  "three",
-  "sleep.",
+  "floor.",
+  "bowl.",
+  "food",
   "5"
  ],
  "beat_mute": [],
@@ -34,6 +36,26 @@
    "voice": "am_adam",
    "speed": 1.0,
    "filter": "volume=2.2,aecho=0.8:0.3:30:0.2"
+  },
+  "growl1": {
+   "synth": "growl",
+   "dur": 0.8,
+   "level": 1
+  },
+  "growl2": {
+   "synth": "growl",
+   "dur": 1.0,
+   "level": 2
+  },
+  "growl3": {
+   "synth": "growl",
+   "dur": 1.1,
+   "level": 3
+  },
+  "growl4": {
+   "synth": "growl",
+   "dur": 1.6,
+   "level": 4
   }
  },
  "scenes": [
@@ -56,43 +78,48 @@
     [
      "He won't wake up.",
      0,
-     0.6
+     0.55
     ]
    ]
   },
   {
    "segs": [
     [
-     "So you meow in his ear.",
+     "So you meow.",
      0,
-     0.35
+     0.45
     ],
     [
-     "Genius!",
-     1,
+     "He pulls the blanket over his head.",
+     0,
      0.5
     ]
-   ]
+   ],
+   "extra": 0.2
   },
   {
    "segs": [
     [
-     "But he puts in earplugs.",
+     "So you meow louder.",
      0,
-     0.6
-    ]
-   ]
-  },
-  {
-   "segs": [
-    [
-     "So you knock his glass of water off the nightstand.",
-     0,
-     0.35
+     0.45
     ],
     [
-     "Clever.",
-     1,
+     "He puts in earplugs.",
+     0,
+     0.2
+    ],
+    {
+     "clip": "growl1",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you knock his water off the nightstand.",
+     0,
      0.5
     ]
    ],
@@ -101,15 +128,19 @@
   {
    "segs": [
     [
-     "But he catches it.",
+     "He catches it.",
      0,
-     0.35
+     0.25
     ],
     [
-     "Without opening his eyes.",
+     "Eyes closed.",
      0,
-     0.6
-    ]
+     0.2
+    ],
+    {
+     "clip": "growl2",
+     "gap": 0.3
+    }
    ]
   },
   {
@@ -117,28 +148,33 @@
     [
      "So you sit on his face.",
      0,
-     0.35
-    ],
-    [
-     "Perfect!",
-     1,
      0.5
     ]
-   ]
+   ],
+   "extra": 0.2
   },
   {
    "segs": [
     [
-     "But he rolls over, and now you're the pillow.",
+     "He rolls over.",
      0,
-     0.6
-    ]
+     0.25
+    ],
+    [
+     "Now you're the pillow.",
+     0,
+     0.2
+    ],
+    {
+     "clip": "growl3",
+     "gap": 0.3
+    }
    ]
   },
   {
    "segs": [
     [
-     "So you push the lamp.",
+     "So you take out the lamp.",
      0,
      0.3
     ],
@@ -148,42 +184,39 @@
      0.3
     ],
     [
-     "And the entire four-shelf bookshelf.",
+     "And the entire bookshelf.",
      0,
-     0.45
-    ],
-    [
-     "Much better.",
-     1,
      0.6
     ]
    ],
-   "extra": 0.5
+   "extra": 0.4
   },
   {
    "segs": [
     [
-     "He wakes up.",
+     "Now he sleeps on the floor.",
+     0,
+     0.45
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "Right next to your bowl.",
      0,
      0.35
     ],
     [
-     "He feeds you.",
+     "With the food bag under his pillow.",
      0,
-     0.5
-    ]
-   ],
-   "extra": 0.3
-  },
-  {
-   "segs": [
-    [
-     "You eat three bites and go back to sleep.",
-     0,
-     0.9
-    ]
-   ],
-   "extra": 0.3
+     0.4
+    ],
+    {
+     "clip": "growl4",
+     "gap": 0.4
+    }
+   ]
   },
   {
    "segs": [
@@ -195,7 +228,7 @@
    ]
   }
  ],
- "caption": "It's 5 a.m. The bowl's been empty for six hours and he's snoring through all of it. Guess who wins. 🍽️🐈\nSend this to someone whose cat does this.\nNew episode every day.",
+ "caption": "It's 5 a.m. The bowl's been empty for six hours. You try everything. He beats you every single time. 🍽️😾\nSend this to someone whose cat does this.\nNew episode every day.",
  "hashtags_youtube": "#cat #funnycats #catlife #brainrot #shorts",
  "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels",
  "hook_card": "5 A.M. VS EMPTY BOWL"

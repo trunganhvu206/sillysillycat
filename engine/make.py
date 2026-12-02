@@ -61,9 +61,24 @@ def clean(a):
     return a
 
 
+def growl(d=0.9, level=1.0):
+    """Cat growl: low rumbling noise + throaty tone, rougher and louder with level (1..4)."""
+    import numpy as np
+    rng = np.random.default_rng(int(level * 7)); n = int(d * SR); t = np.arange(n) / SR
+    f0 = 95 + 15 * level + 10 * np.sin(2 * np.pi * 1.3 * t)
+    tone = sum(np.sin(2 * np.pi * np.cumsum(f0 * h) / SR) / h for h in (1, 2, 3, 4))
+    am = 0.55 + 0.45 * np.sign(np.sin(2 * np.pi * (24 + 4 * level) * t))
+    noise = np.convolve(rng.standard_normal(n), np.ones(12) / 12, 'same')
+    env = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.15)
+    x = (tone * 0.5 + noise * 1.5) * am * env
+    return 0.25 * (0.6 + 0.2 * level) * x / (np.abs(x).max() + 1e-9)
+
+
 def make_clip(k, spec, out):
     """Extra voice clips (e.g. a human scream) inserted between narration segments."""
     import soundfile as sf, librosa
+    if spec.get("synth") == "growl":
+        sf.write(out, growl(spec.get("dur", 0.9), spec.get("level", 1)), SR); return
     a, _ = k.create(spec["text"], voice=spec.get("voice", "am_adam"), speed=spec.get("speed", 0.75), lang="en-us")
     a, _ = librosa.effects.trim(a, top_db=40)
     sf.write(out + ".raw.wav", a, SR)
