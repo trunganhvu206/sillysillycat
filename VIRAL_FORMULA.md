@@ -34,12 +34,12 @@ Rules: short sentences (4–10 words); every "So you…" must be a reaction to t
 EP1 roughly followed this. The first EP2 (cucumber, linear chain of events) did not, and Tranh rejected it.
 
 ## Delivery rules (from Tranh's feedback, don't break these)
-- Voice: Kokoro **am_liam**, speed ~1.12. No pitch shifting or voice blending (sounded robotic and "creepy").
+- Voice: Kokoro **am_adam** (Tranh's pick on 2026-12-02, replaced am_liam), speed ~1.12. No pitch shifting or voice blending (sounded robotic and "creepy").
 - Each sentence spoken in one breath. Pause ~0.5–0.8 s between phrases (Tranh's own reading), ~0.4 s after punch lines. Don't add extra pauses before "Genius!".
 - Keep word endings, but don't over‑pronounce final b/d. Use the engine's clean() trim, not a hard trim.
 - Write numbers + a.m. so they are read correctly ("3 a.m.", not "3 AM" → "am").
 - A human reaction sound (scream) goes **before** "Genius!".
-- Captions: Poppins Bold, white, 1–2 words, centre at 66% height, key words yellow. Reaction lines ("Genius!", "Much better.") fully yellow. No multicolour, no white flash, no all caps.
+- Captions: Poppins Bold, white, 1–2 words, centred at x=425 (keep the right 230 px clear for the like/comment rail) and 66% height, key words yellow. Reaction lines ("Genius!", "Much better.") fully yellow. No multicolour, no white flash, no all caps.
 - Story must be believable for the human (Tranh rejected "human buys security cameras + hires guards").
 
 ## Packaging
@@ -50,3 +50,10 @@ EP1 roughly followed this. The first EP2 (cucumber, linear chain of events) did 
 
 ## Improve with data
 Every Sunday, check Buffer post metrics (views, watch time, shares) for the week. Write the winners/losers into SERIES.md under "Learnings", and bias the next scripts toward what kept people watching.
+
+## Hook + timing check (ig-reel / ig-human tools, used from EP2 on)
+Tools: `git clone https://github.com/Jakeschincariol/instagram-agent-skill ~/ig-tools && git -C ~/ig-tools checkout d03c56bb598be770c60b201f94237e5d1a4268a6`, run with `python3 -I` from outside that folder.
+1. Write 3+ hook lines (spoken), score them: `python3 -I ~/ig-tools/skills/ig-reel/hookscore.py hooks.txt`. Use one that scores STRONG (70+). Hooks with a time/number, a stake ("won't", "starving") and "you" score best, e.g. EP2 "5 a.m. You're starving. He won't wake up." = 84.4.
+2. Put the hook on screen from frame 1 as a yellow card, ≤6 words, inside the safe zone (y 230–1440, right 230 px clear), e.g. "5 A.M. VS EMPTY BOWL".
+3. Time the script: `python3 -I ~/ig-tools/skills/ig-reel/beats.py script.txt --target 35`. Fix: hook ≤ ~3 s, no beat over 4 s, last line echoes a word from the hook (loop).
+4. Caption: `python3 -I ~/ig-tools/skills/ig-human/detect.py caption.txt`; aim for 65+ (contractions, one number, varied sentence length). The narration itself is meant to be short punchy lines, so its burstiness score stays low on purpose.

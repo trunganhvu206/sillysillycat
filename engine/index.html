@@ -210,15 +210,16 @@ const S=[];
 eval(await (await fetch(`../episodes/${EP}/scenes.js`)).text());
 
 // ---------- overlay drawing
+const CAPX=425; // centre of the safe zone: right 230px is covered by the like/comment rail
 function caption(sc,t){
  let cur=null;for(const c of sc.chunks){if(t>=c.t)cur=c;}
  if(!cur)return;
  const age=t-cur.t;
  ctx.font='700 96px Pop';
  const full=cur.words.map(w=>w.w).join(' ');const fw=ctx.measureText(full).width;
- const target=cur.emph?Math.min(1.1,980/fw):Math.min(1,1000/fw);
+ const target=cur.emph?Math.min(1.1,760/fw):Math.min(1,760/fw);
  const s=lerp(0.4,target,back(cl(age/(cur.emph?0.18:0.14))));
- ctx.save();ctx.translate(W/2,H*0.66);ctx.scale(s,s);
+ ctx.save();ctx.translate(CAPX,H*0.66);ctx.scale(s,s);
  ctx.textBaseline='middle';ctx.lineJoin='round';
  let x=-fw/2;
  const PAL=['#ffd400','#ff6fb1','#7ee06b','#5cc8ff'];

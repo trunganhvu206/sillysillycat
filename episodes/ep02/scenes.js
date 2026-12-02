@@ -30,7 +30,7 @@ const kib = []; for (let i = 0; i < 16; i++) { const a = i * 2.4, r = 0.035 + (i
 const RUG = V(0.3, 0, -1.0);
 const glassStart = V(-0.66, NS_TOP, -2.75);
 
-function drawClock5() { const g = clockTex.userData.g; g.fillStyle = '#101010'; g.fillRect(0, 0, 512, 256); g.fillStyle = '#ff2a2a'; g.font = 'bold 150px monospace'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowColor = '#ff0000'; g.shadowBlur = 25; g.fillText('5:00', 230, 128); g.font = 'bold 60px monospace'; g.fillText('AM', 440, 170); g.shadowBlur = 0; clockTex.needsUpdate = true; }
+function drawClock5(colon = true) { const g = clockTex.userData.g; g.fillStyle = '#101010'; g.fillRect(0, 0, 512, 256); g.fillStyle = '#ff2a2a'; g.font = 'bold 150px monospace'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowColor = '#ff0000'; g.shadowBlur = 25; g.fillText(colon ? '5:00' : '5 00', 230, 128); g.font = 'bold 60px monospace'; g.fillText('AM', 440, 170); g.shadowBlur = 0; clockTex.needsUpdate = true; }
 const headPos = () => { human.g.updateMatrixWorld(true); return human.head.getWorldPosition(V(0, 0, 0)); };
 const handPos = () => { human.g.updateMatrixWorld(true); return human.arms[1].localToWorld(V(0, -0.62, 0)); };
 
@@ -47,17 +47,17 @@ globalThis.epReset = (T) => {
 function catOnRug() { cat.g.position.copy(RUG); cat.g.rotation.set(0, 0, 0); }
 function kibbleCount(n) { kib.forEach((k, i) => k.visible = i < n); }
 
-// 0 You just want breakfast. (empty bowl, big eyes)
-S.push((t, D) => {
-  catOnRug(); cat.eyes.forEach(e => e.scale.setScalar(1.35)); blink(cat, t, 1.4); cat.head.rotation.z = Math.sin(t * 2) * 0.08;
-  setCam(V(0.3, 0.62, lerp(0.75, 0.55, eio(seg(t, 0, D)))), V(0.3, 0.55, -1.0), 50);
-});
-// 1 But it's 5 a.m. and the human is asleep.
+// 0 5 a.m. (clock) -> You're starving. (empty bowl)
 S.push((t, D, sc) => {
-  const tA = ct(sc, 'and') - 0.05;
-  if (t < tA) { setCam(V(-0.2, 2.9, lerp(-2.3, -2.6, seg(t, 0, tA))), V(-0.2, 2.88, -3.97), 50); return; }
+  const tY = ct(sc, "You're") - 0.05;
+  if (t < tY) { drawClock5(Math.floor(t * 4) % 2 == 0); setCam(V(-0.2, 2.9, lerp(-2.2, -2.55, seg(t, 0, tY))), V(-0.2, 2.88, -3.97), 50); return; }
+  catOnRug(); cat.eyes.forEach(e => e.scale.setScalar(1.35)); blink(cat, t, tY + 0.9); cat.head.rotation.z = Math.sin(t * 2) * 0.08;
+  setCam(V(0.3, 0.62, lerp(0.75, 0.55, eio(seg(t, tY, D)))), V(0.3, 0.55, -1.0), 50);
+});
+// 1 He won't wake up.
+S.push((t, D) => {
   OV.zzz = 'human';
-  setCam(V(-0.55, 2.7, -1.75), V(-1.75, 1.0, -3.35), 46);
+  setCam(V(-0.55, 2.7, lerp(-1.75, -1.95, eio(seg(t, 0, D)))), V(-1.75, 1.0, -3.35), 46);
 });
 // 2 So you meow in his ear. Genius!
 S.push((t, D, sc) => {
@@ -132,7 +132,7 @@ S.push((t, D, sc) => {
   cat.eyes.forEach(e => e.scale.setScalar(lerp(1, 1.6, r)));
   cat.tail.rotation.y = Math.sin(t * 9) * 0.6 * r;     // only the tail can still move
   if (r > 0.95) OV.zzz = 'human';
-  const tp = ct(sc, 'Now');
+  const tp = ct(sc, 'now');
   if (t < tp) setCam(V(0.55, 2.15, -2.35), V(-1.8, 1.0, -3.45), 44);
   else setCam(vl(V(0.2, 1.75, -2.6), V(-0.15, 1.6, -2.8), eio(seg(t, tp, D))), V(-1.8, 1.05, -3.6), 40);
 });
@@ -172,7 +172,7 @@ S.push((t, D, sc) => {
 S.push((t, D, sc) => {
   lampPivot.rotation.x = Math.PI / 2; shelf.rotation.x = Math.PI / 2;
   catOnRug(); kibbleCount(16);
-  const ts = ct(sc, 'And');
+  const ts = ct(sc, 'go');
   if (t < ts) {
     const b = [0.55, 0.85, 1.15]; let dip = 0; b.forEach(x => { dip = Math.max(dip, Math.max(0, 1 - Math.abs(t - x) / 0.13)); });
     cat.head.rotation.x = 0.25 + dip * 0.45; kibbleCount(16 - b.filter(x => t > x + 0.05).length);
@@ -185,17 +185,29 @@ S.push((t, D, sc) => {
     setCam(V(0.95, 0.95, 0.35), V(0.3, 0.35, -0.85), lerp(50, 44, eio(seg(t, ts, D))));
   }
 });
-// 11 You just want breakfast. (same shot as the opening -> loops)
+// 11 Until 5 a.m.  (cat asleep -> back to the blinking clock = the first frame, so the video loops)
 S.push((t, D) => {
   lampPivot.rotation.x = Math.PI / 2; shelf.rotation.x = Math.PI / 2;
-  catOnRug(); kibbleCount(13); cat.eyes.forEach(e => e.scale.setScalar(1.35)); cat.head.rotation.z = Math.sin(t * 2) * 0.08;
-  setCam(V(0.3, 0.62, lerp(0.75, 0.55, eio(seg(t, 0, D)))), V(0.3, 0.55, -1.0), 50);
+  if (t < 0.6) {
+    kibbleCount(13); cat.g.position.set(0.3, -0.08, -1.0); cat.body.scale.set(1.05, 0.85, 1.15); cat.head.position.y = 0.66;
+    cat.eyes.forEach(e => e.visible = false); cat.closed.forEach(c => c.visible = true); OV.zzz = 'cat';
+    setCam(V(0.95, 0.95, 0.35), V(0.3, 0.35, -0.85), 44); return;
+  }
+  clock.position.set(-0.2, 2.9, -3.94); clock.rotation.set(0, 0, 0); drawClock5(Math.floor(t * 4) % 2 == 0);
+  setCam(V(-0.2, 2.9, lerp(-2.55, -2.2, seg(t, 0.6, D))), V(-0.2, 2.88, -3.97), 50);
 });
 
 // ---------- 2D overlays: "MEOW!" and "Z z z"
 function toScreen(p) { const v = p.clone().project(cam); return [(v.x + 1) / 2 * 1080, (1 - v.y) / 2 * 1920]; }
 globalThis.epOverlay = (ctx, T, si, t) => {
   ctx.save(); ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  if (T < 2.6) {   // hook card: up from frame 1, <=6 words, inside the safe zone
+    const a = Math.min(1, (2.6 - T) / 0.3); ctx.globalAlpha = a;
+    ctx.font = '700 130px Pop'; const txt = '5 A.M. VS EMPTY BOWL'; const w = ctx.measureText(txt).width;
+    const sc_ = Math.min(1, 760 / w); ctx.save(); ctx.translate(425, 420); ctx.scale(sc_, sc_);
+    ctx.fillStyle = '#ffd400'; ctx.beginPath(); ctx.roundRect(-w / 2 - 30, -70, w + 60, 120, 24); ctx.fill();
+    ctx.fillStyle = '#111'; ctx.fillText(txt, 0, 18); ctx.restore(); ctx.globalAlpha = 1;
+  }
   if (OV.meow !== undefined) {
     cat.g.updateMatrixWorld(true); const [x, y] = toScreen(cat.head.getWorldPosition(V()));
     const s = 1 + Math.abs(Math.sin(t * 9)) * 0.2;

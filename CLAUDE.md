@@ -14,7 +14,7 @@ Read `VIRAL_FORMULA.md` (rules + Tranh's feedback) and `SERIES.md` (queue + log)
 ## Daily run (scheduled)
 1. `python3 engine/make.py setup`.
 2. Take the first `todo` row in SERIES.md (or write new episodes if fewer than 3 `todo` remain).
-3. Write `script.json`, `scenes.js`, `sfx.py` following VIRAL_FORMULA.md. 9–12 scenes, 25–40 s.
+3. Write `script.json`, `scenes.js`, `sfx.py` following VIRAL_FORMULA.md (script structure + "Hook + timing check" with the ig-reel tools). 9–12 scenes, 25–40 s. Voice: am_adam. Copy the hook-card overlay from episodes/ep02/scenes.js.
 4. `python3 engine/make.py voice <ep>` then `stills <ep> <times…>` at the busiest moments of every scene. **Look at the sheet** (Read the jpg): characters in frame, captions readable, no clipping through walls/bed. Fix and repeat.
 5. `python3 engine/make.py render <ep>` (≈6–8 min, run in background and poll) then `mix <ep>`. Read `build/contact.jpg` to check the whole film.
 6. Commit only `episodes/<ep>/` (script, scenes, sfx, mp4) + SERIES.md; push to `main`.

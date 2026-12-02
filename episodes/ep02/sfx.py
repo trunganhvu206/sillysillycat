@@ -13,4 +13,4 @@ add(what, S(9) + 0.12, 0.9)
 tf = [c["t"] for c in TL[9]["chunks"] if c["words"][0]["w"] == "He" and c["t"] > 1][0]
 for i in range(10): add(pop(), S(9) + tf + i * 0.08, 0.25)
 for x in (0.55, 0.85, 1.15): add(thud(0.08), S(10) + x, 0.5)
-add(purr(2.0), S(10) + ct(10, "And") + 0.2, 0.5)
+add(purr(2.0), S(10) + ct(10, "go") + 0.2, 0.5)

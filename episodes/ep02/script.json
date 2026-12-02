@@ -1,11 +1,11 @@
 {
  "title": "So You're a Cat… at 5 AM 🍽️😼 #shorts",
- "voice": "am_liam",
+ "voice": "am_adam",
  "speed": 1.12,
  "pronounce": {},
  "highlight": [
-  "breakfast.",
-  "asleep.",
+  "starving.",
+  "wake",
   "ear.",
   "earplugs.",
   "glass",
@@ -18,7 +18,8 @@
   "bookshelf.",
   "feeds",
   "three",
-  "sleep."
+  "sleep.",
+  "5"
  ],
  "beat_mute": [],
  "clips": {
@@ -39,16 +40,21 @@
   {
    "segs": [
     [
-     "You just want breakfast.",
+     "5 a.m.",
      0,
-     0.6
+     0.15
+    ],
+    [
+     "You're starving.",
+     0,
+     0.5
     ]
    ]
   },
   {
    "segs": [
     [
-     "But it's 5 a.m. and the human is asleep.",
+     "He won't wake up.",
      0,
      0.6
     ]
@@ -80,7 +86,7 @@
   {
    "segs": [
     [
-     "So you knock his glass off the nightstand.",
+     "So you knock his glass of water off the nightstand.",
      0,
      0.35
     ],
@@ -123,12 +129,7 @@
   {
    "segs": [
     [
-     "But he rolls over.",
-     0,
-     0.35
-    ],
-    [
-     "Now you're the pillow.",
+     "But he rolls over, and now you're the pillow.",
      0,
      0.6
     ]
@@ -147,7 +148,7 @@
      0.3
     ],
     [
-     "And the entire bookshelf.",
+     "And the entire four-shelf bookshelf.",
      0,
      0.45
     ],
@@ -177,12 +178,7 @@
   {
    "segs": [
     [
-     "You eat three bites.",
-     0,
-     0.4
-    ],
-    [
-     "And go back to sleep.",
+     "You eat three bites and go back to sleep.",
      0,
      0.9
     ]
@@ -192,14 +188,15 @@
   {
    "segs": [
     [
-     "You just want breakfast.",
+     "Until 5 a.m.",
      0,
-     1.0
+     0.9
     ]
    ]
   }
  ],
- "caption": "5 a.m. You want breakfast. He wants sleep. Only one of you wins. 🍽️🐈\nSend this to someone whose cat does this.\nNew episode every day.",
+ "caption": "It's 5 a.m. The bowl's been empty for six hours and he's snoring through all of it. Guess who wins. 🍽️🐈\nSend this to someone whose cat does this.\nNew episode every day.",
  "hashtags_youtube": "#cat #funnycats #catlife #brainrot #shorts",
- "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels"
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels",
+ "hook_card": "5 A.M. VS EMPTY BOWL"
 }
