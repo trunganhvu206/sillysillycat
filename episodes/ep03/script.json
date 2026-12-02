@@ -1,0 +1,203 @@
+{
+ "title": "So You're a Cat… on Vet Day 🏥😼 #shorts",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "pronounce": {
+  "9 a.m.": "9am"
+ },
+ "highlight": [
+  "Vet",
+  "day.",
+  "not",
+  "bed.",
+  "treat",
+  "bag!",
+  "legs",
+  "out.",
+  "liquid.",
+  "anyway!",
+  "door",
+  "four",
+  "upright!",
+  "drop",
+  "phone",
+  "tomorrow.",
+  "Tomorrow.",
+  "9"
+ ],
+ "beat_mute": [],
+ "clips": {
+  "meow": {
+   "text": "Meeeow!",
+   "voice": "af_bella",
+   "speed": 0.9,
+   "filter": "rubberband=pitch=1.5,volume=1.6"
+  },
+  "bleep": {
+   "synth": "beep",
+   "dur": 0.32,
+   "caption": "f***ing"
+  }
+ },
+ "scenes": [
+  {
+   "segs": [
+    [
+     "9 a.m.",
+     0,
+     0.15
+    ],
+    [
+     "Vet day.",
+     0,
+     0.45
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "You're not going.",
+     0,
+     0.55
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you hide under the bed.",
+     0,
+     0.45
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "And he",
+     2,
+     0.02
+    ],
+    {
+     "clip": "bleep",
+     "gap": 0.02
+    },
+    [
+     "shakes the treat bag!",
+     2,
+     0.5
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "And your legs just walk out.",
+     0,
+     0.6
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "So you go full liquid.",
+     0,
+     0.5
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "And he",
+     2,
+     0.02
+    ],
+    {
+     "clip": "bleep",
+     "gap": 0.02
+    },
+    [
+     "picks you up anyway!",
+     2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you grab the door with all four legs.",
+     0,
+     0.5
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "And he",
+     2,
+     0.02
+    ],
+    {
+     "clip": "bleep",
+     "gap": 0.02
+    },
+    [
+     "turns the carrier upright!",
+     2,
+     0.3
+    ],
+    [
+     "You just drop in.",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "Then his phone buzzes.",
+     0,
+     0.5
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "The appointment is tomorrow.",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "Tomorrow.",
+     0,
+     0.3
+    ],
+    [
+     "9 a.m.",
+     0,
+     0.9
+    ]
+   ]
+  }
+ ],
+ "caption": "Vet day, 9 a.m. You hid under the bed, went full liquid, starfished on the carrier door, and he still won all 3 rounds. Then his phone buzzed. It's tomorrow. 🏥😾\nSend this to someone whose cat's done this.\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #catlife #brainrot #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels",
+ "hook_card": "VET DAY. NOT GOING."
+}
