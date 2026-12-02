@@ -36,6 +36,25 @@ const foodBag = new THREE.Group(); foodBag.position.set(0.72, 0, -1.0); scene.ad
 mesh(new THREE.BoxGeometry(0.5, 0.14, 0.3), M(0xc8843a), 0, 0.07, 0, foodBag);
 const bagLabel = mesh(new THREE.PlaneGeometry(0.3, 0.1), new THREE.MeshBasicMaterial({ map: canvasTex(256, 96, (g, w, h) => { g.fillStyle = '#fff3d6'; g.fillRect(0, 0, w, h); g.fillStyle = '#d0402a'; g.font = 'bold 54px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('CAT FOOD', w / 2, h / 2 + 2); }) }), -0.252, 0.075, 0, foodBag); bagLabel.rotation.y = -Math.PI / 2;
 function angry(level) { cat.brows.forEach(b => b.visible = true); cat.eyes.forEach(e => e.scale.set(1, Math.max(0.3, 0.55 - level * 0.06), 1)); }
+
+// draped duvet over the sleeping human; a clipping plane decides how far up it is pulled
+renderer.localClippingEnabled = true;
+const coverPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 2.95);      // keeps z >= -2.95 (chest)
+const drapeGeo = new THREE.PlaneGeometry(2.15, 3.35, 48, 80); drapeGeo.rotateX(-Math.PI / 2);
+{ const P = drapeGeo.attributes.position, CX = -1.8, CZ = -2.27;
+  for (let i = 0; i < P.count; i++) {
+    const x = P.getX(i) + CX, z = P.getZ(i) + CZ, dx = x - CX; let h = 0.8;
+    if (z > -3.2 && z < -2.25) h = Math.max(h, 0.95 + Math.sqrt(Math.max(0, 0.42 * 0.42 - dx * dx)));        // torso
+    if (z >= -2.25) h = Math.max(h, 0.86 + 0.75 * Math.sqrt(Math.max(0, 0.36 * 0.36 - dx * dx)));         // legs
+    const dz = z + 3.62, dh = Math.sqrt(dx * dx + dz * dz); h = Math.max(h, 1.06 + Math.sqrt(Math.max(0, 0.36 * 0.36 - dh * dh)));  // head
+    const edge = Math.abs(dx) - 0.95; if (edge > 0) h -= edge * 3.2;                                            // hang over the sides
+    h += 0.012 * Math.sin(x * 19) * Math.sin(z * 13);                                                          // soft wrinkles
+    P.setXYZ(i, x, h, z);
+  } drapeGeo.computeVertexNormals(); }
+const drape = new THREE.Mesh(drapeGeo, new THREE.MeshStandardMaterial({ color: 0xe0707f, roughness: 0.85, side: THREE.DoubleSide, clippingPlanes: [coverPlane] }));
+drape.castShadow = true; drape.receiveShadow = true; scene.add(drape);
+const hem = mesh(new THREE.CylinderGeometry(0.07, 0.07, 2.1, 16), M(0xd25f6f), -1.8, 1.0, -2.95); hem.rotation.z = Math.PI / 2;
+function cover(z) { coverPlane.constant = -z; hem.position.z = z; const dz = z + 3.62; hem.position.y = z < -3.15 ? 1.06 + Math.sqrt(Math.max(0, 0.36 * 0.36 - dz * dz)) + 0.03 : 1.36; }
 const RUG = V(0.3, 0, -1.0);
 const glassStart = V(-0.66, NS_TOP, -2.75);
 
@@ -52,6 +71,7 @@ globalThis.epReset = (T) => {
   bowl.visible = true; kib.forEach(k => k.visible = false);
   human.g.rotation.set(0, 0, 0);
   cup.visible = false;
+  blanket.visible = false; drape.visible = true; hem.visible = false; cover(-2.95);
   headBlanket.visible = false; floorPillow.visible = false; floorBlanket.visible = false; foodBag.visible = false;
 };
 function catOnRug() { cat.g.position.copy(RUG); cat.g.rotation.set(0, 0, 0); }
@@ -69,29 +89,21 @@ S.push((t, D) => {
   OV.zzz = 'human';
   setCam(V(-0.55, 2.7, lerp(-1.75, -1.95, eio(seg(t, 0, D)))), V(-1.75, 1.0, -3.35), 46);
 });
-// 2 So you meow. He pulls the blanket over his head.
-S.push((t, D, sc) => {
+// 2 So you meow in his ear.
+S.push((t, D) => {
   cat.g.position.set(-2.32, 0.745, -3.45); cat.g.rotation.y = Math.PI / 2 - 0.35;
-  const tp = ct(sc, 'He');
-  if (t < tp) { OV.meow = { t, s: 1 }; cat.head.rotation.x = -0.15 + Math.abs(Math.sin(t * 9)) * 0.12; }
-  const up = seg(t, tp + 0.1, tp + 0.7);
-  human.arms[1].rotation.set(2.6 * Math.sin(Math.min(up, 1) * Math.PI * 0.5), 0, 0.35);
-  if (up > 0) { const h = headPos(); headBlanket.visible = true; headBlanket.position.copy(h); headBlanket.scale.set(1, 0.75, 1.1).multiplyScalar(Math.max(0.01, eout(up))); }
-  if (t > tp + 0.7) cat.eyes.forEach(e => e.scale.setScalar(1.25));
+  OV.meow = { t, s: 1 + seg(t, 0, D) * 0.6 }; cat.head.rotation.x = -0.15 + Math.abs(Math.sin(t * 9)) * 0.12;
   setCam(V(-0.85, 2.55, -1.9), V(-2.0, 0.95, -3.5), 48);
 });
-// 3 So you meow louder. He puts in earplugs. (grrr 1)
+// 3 And he f***ing pulls the blanket over his head!
 S.push((t, D, sc) => {
   cat.g.position.set(-2.32, 0.745, -3.45); cat.g.rotation.y = Math.PI / 2 - 0.35;
-  const tp = ct(sc, 'He'), tg = sc.growl1_t;
-  if (t < tp) { OV.meow = { t, s: 1.6 }; shakeT = t; cat.head.rotation.x = -0.25 + Math.abs(Math.sin(t * 12)) * 0.15;
-    const h = headPos(); headBlanket.visible = true; headBlanket.position.copy(h); }
-  const up = Math.sin(seg(t, tp, tp + 0.9) * Math.PI);
-  human.arms[1].rotation.set(2.6 * up, 0, 0.35);
-  plugs.forEach(p => { p.visible = t > tp + 0.5; p.scale.setScalar(t > tp + 0.5 ? lerp(0.3, 1, back(seg(t, tp + 0.5, tp + 0.7))) : 1); });
-  if (t < tg - 0.1) { setCam(V(-0.95, 2.45, -2.15), V(-1.95, 0.95, -3.5), 44, t < tp ? 0.015 : 0); return; }
-  angry(1); OV.anger = { level: 1, t: t - tg }; cat.head.rotation.z = Math.sin(t * 40) * 0.05;
-  setCam(V(-1.05, 1.95, -2.45), V(-2.15, 1.3, -3.4), 44);
+  const tp = ct(sc, 'pulls'); const up = eio(seg(t, tp - 0.1, tp + 0.6));
+  human.arms[1].rotation.set(2.4 * Math.sin(up * Math.PI) , 0, 0.35);
+  cover(lerp(-2.95, -4.0, up));
+  cat.eyes.forEach(e => e.scale.setScalar(t > tp + 0.4 ? 1.45 : 1)); cat.head.rotation.z = t > tp + 0.4 ? 0.25 : 0;
+  if (t > tp + 0.7) OV.anger = { level: 1, t: t - tp - 0.7 };
+  setCam(V(-0.85, 2.55, lerp(-1.9, -2.1, eio(seg(t, 0, D)))), V(-1.95, 0.95, -3.45), 48);
 });
 // 4 So you knock his water off the nightstand.
 S.push((t, D) => {
@@ -110,11 +122,9 @@ S.push((t, D, sc) => {
   const from = V(-0.75, NS_TOP, -2.75);
   if (fall < 1) { glass.position.copy(vl(from, h, eio(fall))); glass.position.y = lerp(NS_TOP, h.y + 0.02, fall * fall); glass.rotation.z = fall * 1.2; }
   else { glass.position.copy(h); glass.position.y += 0.02; glass.rotation.z = 0; }
-  const tw = ct(sc, 'Eyes'), tg = sc.growl2_t;
+  const tw = ct(sc, 'With');
   if (t < tw) { setCam(V(-0.45, 2.0, -0.85), V(-1.0, 0.8, -2.95), 52); return; }
-  if (t < tg - 0.1) { setCam(V(-1.05, 2.25, -2.45), V(-1.8, 0.95, -3.55), lerp(42, 34, eio(seg(t, tw, tg)))); return; }
-  angry(2); OV.anger = { level: 2, t: t - tg }; cat.head.rotation.set(0, Math.PI / 2, Math.sin(t * 45) * 0.07);
-  setCam(V(0.7, 1.65, -1.55), V(-0.3, 1.0, -2.75), 46);
+  setCam(V(-1.05, 2.25, -2.45), V(-1.8, 0.95, -3.55), lerp(42, 32, eio(seg(t, tw, D))));
 });
 // 6 So you sit on his face.
 S.push((t, D) => {
@@ -141,8 +151,8 @@ S.push((t, D, sc) => {
   cat.eyes.forEach(e => e.scale.setScalar(lerp(1, 1.6, r)));
   cat.tail.rotation.y = Math.sin(t * 9) * 0.6 * r;
   if (r > 0.95) OV.zzz = 'human';
-  const tp = ct(sc, 'Now'), tg = sc.growl3_t;
-  if (t > tg - 0.05) { angry(3); OV.anger = { level: 3, t: t - tg }; cat.head.rotation.z = Math.sin(t * 50) * 0.06; }
+  const tp = ct(sc, 'Now');
+  if (t > tp + 0.3) { angry(3); OV.anger = { level: 2, t: t - tp - 0.3 }; cat.head.rotation.z = Math.sin(t * 50) * 0.05; }
   if (t < tp) setCam(V(0.55, 2.15, -2.35), V(-1.8, 1.0, -3.45), 44);
   else setCam(vl(V(0.2, 1.75, -2.6), V(-0.15, 1.6, -2.8), eio(seg(t, tp, D))), V(-1.8, 1.05, -3.6), 40);
 });
@@ -165,7 +175,7 @@ S.push((t, D, sc) => {
 function aftermath() { lampPivot.rotation.x = Math.PI / 2; shelf.rotation.x = Math.PI / 2; clock.position.set(-0.05, 0.26, -3.54); clock.rotation.set(-0.35, 0, 0.25); }
 function floorBed() {
   human.g.position.set(0.95, -0.42, 0.32); plugs.forEach(p => p.visible = true);
-  floorPillow.visible = true; floorBlanket.visible = true; foodBag.visible = true;
+  floorPillow.visible = true; floorBlanket.visible = true; foodBag.visible = true; drape.visible = false; hem.visible = false; blanket.visible = true;
   human.arms.forEach((a, i) => a.rotation.set(0, 0, (i ? -1 : 1) * 0.1));
 }
 // 9 Now he sleeps on the floor.
@@ -176,7 +186,7 @@ S.push((t, D) => {
 // 10 Right next to your bowl. With the food bag under his pillow. (grrr 4, max anger)
 S.push((t, D, sc) => {
   aftermath(); floorBed(); kibbleCount(0);
-  const tw = ct(sc, 'With'), tg = sc.growl4_t;
+  const tw = ct(sc, 'With'), tg = ct(sc, 'pillow!') + 0.25;
   cat.g.position.set(0.25, 0, -1.3); cat.g.rotation.set(0, 0.9, 0);
   if (t < tw) { OV.zzz = 'human'; cat.visible = false; cat.g.visible = false; setCam(V(-0.75, 1.15, 0.2), V(0.55, 0.2, -0.75), 48); return; }
   if (t < tg - 0.1) { OV.zzz = 'human'; cat.g.visible = false; setCam(vl(V(-0.6, 0.5, -0.35), V(-0.35, 0.4, -0.5), eio(seg(t, tw, tg))), V(0.8, 0.12, -1.0), 50); return; }
@@ -216,9 +226,6 @@ globalThis.epOverlay = (ctx, T, si, t) => {
     ctx.strokeStyle = '#e02020'; ctx.lineWidth = 16; ctx.lineCap = 'round';
     for (let i = 0; i < 4; i++) { ctx.save(); ctx.rotate(i * Math.PI / 2); ctx.beginPath(); ctx.arc(45, 45, 32, Math.PI, Math.PI * 1.5); ctx.stroke(); ctx.restore(); }
     ctx.restore();
-    ctx.save(); ctx.translate(x - 150, y - 200); const gs = (0.8 + L * 0.25) * k; ctx.scale(gs, gs); ctx.rotate(-0.12 + Math.sin(t * 40) * 0.03);
-    ctx.font = '700 100px Pop'; ctx.lineWidth = 18; ctx.strokeStyle = '#111'; const g = 'G' + 'R'.repeat(2 + L) + '!';
-    ctx.strokeText(g, 0, 0); ctx.fillStyle = L >= 3 ? '#ff4040' : '#fff'; ctx.fillText(g, 0, 0); ctx.restore();
   }
   if (OV.zzz) {
     const p = OV.zzz === 'cat' ? (cat.g.updateMatrixWorld(true), cat.head.getWorldPosition(V())) : headPos();

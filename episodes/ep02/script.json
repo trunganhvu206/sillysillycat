@@ -6,20 +6,20 @@
  "highlight": [
   "starving.",
   "wake",
-  "meow.",
+  "ear.",
   "blanket",
-  "louder.",
-  "earplugs.",
+  "head!",
   "water",
   "catches",
-  "closed.",
+  "closed!",
   "face.",
-  "pillow.",
+  "rolls",
+  "pillow!",
   "lamp.",
   "clock.",
   "bookshelf.",
-  "floor.",
-  "bowl.",
+  "floor!",
+  "bowl!",
   "food",
   "5"
  ],
@@ -37,25 +37,10 @@
    "speed": 1.0,
    "filter": "volume=2.2,aecho=0.8:0.3:30:0.2"
   },
-  "growl1": {
-   "synth": "growl",
-   "dur": 0.8,
-   "level": 1
-  },
-  "growl2": {
-   "synth": "growl",
-   "dur": 1.0,
-   "level": 2
-  },
-  "growl3": {
-   "synth": "growl",
-   "dur": 1.1,
-   "level": 3
-  },
-  "growl4": {
-   "synth": "growl",
-   "dur": 1.6,
-   "level": 4
+  "bleep": {
+   "synth": "beep",
+   "dur": 0.32,
+   "caption": "f***ing"
   }
  },
  "scenes": [
@@ -78,21 +63,16 @@
     [
      "He won't wake up.",
      0,
-     0.55
+     0.5
     ]
    ]
   },
   {
    "segs": [
     [
-     "So you meow.",
+     "So you meow in his ear.",
      0,
      0.45
-    ],
-    [
-     "He pulls the blanket over his head.",
-     0,
-     0.5
     ]
    ],
    "extra": 0.2
@@ -100,19 +80,19 @@
   {
    "segs": [
     [
-     "So you meow louder.",
-     0,
-     0.45
-    ],
-    [
-     "He puts in earplugs.",
-     0,
-     0.2
+     "And he",
+     2,
+     0.02
     ],
     {
-     "clip": "growl1",
-     "gap": 0.3
-    }
+     "clip": "bleep",
+     "gap": 0.02
+    },
+    [
+     "pulls the blanket over his head!",
+     2,
+     0.6
+    ]
    ]
   },
   {
@@ -120,7 +100,7 @@
     [
      "So you knock his water off the nightstand.",
      0,
-     0.5
+     0.45
     ]
    ],
    "extra": 0.3
@@ -128,19 +108,24 @@
   {
    "segs": [
     [
-     "He catches it.",
-     0,
+     "And he",
+     2,
+     0.02
+    ],
+    {
+     "clip": "bleep",
+     "gap": 0.02
+    },
+    [
+     "catches it!",
+     2,
      0.25
     ],
     [
-     "Eyes closed.",
-     0,
-     0.2
-    ],
-    {
-     "clip": "growl2",
-     "gap": 0.3
-    }
+     "With his eyes closed!",
+     2,
+     0.6
+    ]
    ]
   },
   {
@@ -148,7 +133,7 @@
     [
      "So you sit on his face.",
      0,
-     0.5
+     0.45
     ]
    ],
    "extra": 0.2
@@ -156,19 +141,15 @@
   {
    "segs": [
     [
-     "He rolls over.",
-     0,
+     "And he rolls over!",
+     2,
      0.25
     ],
     [
-     "Now you're the pillow.",
-     0,
-     0.2
-    ],
-    {
-     "clip": "growl3",
-     "gap": 0.3
-    }
+     "Now you're the pillow!",
+     2,
+     0.6
+    ]
    ]
   },
   {
@@ -184,9 +165,9 @@
      0.3
     ],
     [
-     "And the entire bookshelf.",
+     "The entire bookshelf.",
      0,
-     0.6
+     0.55
     ]
    ],
    "extra": 0.4
@@ -194,28 +175,24 @@
   {
    "segs": [
     [
-     "Now he sleeps on the floor.",
-     0,
-     0.45
+     "And now he sleeps on the floor!",
+     2,
+     0.4
     ]
    ]
   },
   {
    "segs": [
     [
-     "Right next to your bowl.",
-     0,
-     0.35
+     "Next to your bowl!",
+     2,
+     0.3
     ],
     [
-     "With the food bag under his pillow.",
-     0,
-     0.4
-    ],
-    {
-     "clip": "growl4",
-     "gap": 0.4
-    }
+     "With the food bag under his pillow!",
+     2,
+     0.8
+    ]
    ]
   },
   {

@@ -29,7 +29,7 @@ The Dale videos (both) and the "shower war" video are not "a sequence of events"
 4. **Resolution:** the most extreme solution finally works ("Now you finally sleep in peace."), or an ironic twist where the antagonist didn't even notice ("That was so romantic. Let's do it every day.").
 5. **Loop:** the last line repeats the first line so the video flows straight back into itself.
 
-**Tranh's version of the loop (from EP2 on):** drop the sarcastic "Genius! / Clever. / Perfect!" when the human wins the round, because the cat clearly wasn't clever. Instead the cat gets **angrier every round**: a growl clip (`{"synth": "growl", "level": 1..4}`), red anger marks and "GRRR!" on screen, eye twitch, red vignette at the max. The cat never gets what it wants, whatever it tries (like Dale always gets back in).
+**Tranh's version of the loop (from EP2 on):** no sarcastic "Genius! / Clever. / Perfect!" and no growl after every round. The **narrator freaks out out loud** every time the human counters, like the Dale narrator: "And he f***ing pulls the blanket over his head!", "And he f***ing catches it! With his eyes closed!" Mark those lines `emph: 2` in script.json (spoken a bit faster and louder) and put the swear as a `{"clip": "bleep"}` (1 kHz beep, caption "f***ing"). The cat's frustration shows on screen (wide eyes, small red anger mark), not in growls. The cat never gets what it wants.
 
 Rules: short sentences (4–10 words); every "So you…" must be a reaction to the previous "But…"; never "then this happened, then that happened"; counters must be things we can *show*. Little Timmy variant: third-person horror setup, escalating creepiness, twist that flips who is scary, last line = first line.
 

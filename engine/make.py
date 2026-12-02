@@ -79,6 +79,10 @@ def make_clip(k, spec, out):
     import soundfile as sf, librosa
     if spec.get("synth") == "growl":
         sf.write(out, growl(spec.get("dur", 0.9), spec.get("level", 1)), SR); return
+    if spec.get("synth") == "beep":   # censor bleep that replaces a swear word
+        import numpy as np
+        n = int(spec.get("dur", 0.32) * SR); t = np.arange(n) / SR; f = np.minimum(1, np.minimum(t, t[::-1]) / 0.006)
+        sf.write(out, 0.3 * np.sin(2 * np.pi * 1000 * t) * f, SR); return
     a, _ = k.create(spec["text"], voice=spec.get("voice", "am_adam"), speed=spec.get("speed", 0.75), lang="en-us")
     a, _ = librosa.effects.trim(a, top_db=40)
     sf.write(out + ".raw.wav", a, SR)
@@ -106,15 +110,18 @@ def voice(ep):
         for seg in scene["segs"]:
             if isinstance(seg, dict) and "clip" in seg:          # {"clip": "scream", "gap": 0.12}
                 c = clips[seg["clip"]]; marks[seg["clip"] + "_t"] = round(VO0 + t, 3)
+                cap = sc_["clips"][seg["clip"]].get("caption")
+                if cap: chunks.append({"words": [{"w": cap, "hl": True}], "t": round(VO0 + t, 3), "emph": False})
                 buf += [c, np.zeros(int(seg.get("gap", 0.12) * SR))]; t += len(c) / SR + seg.get("gap", 0.12)
                 continue
             text, emph, gap = seg
             spoken = text
             for a_, b_ in pron.items(): spoken = spoken.replace(a_, b_)
-            a, _ = k.create(spoken, voice=vs, speed=speed, lang="en-us"); a = clean(a)
+            a, _ = k.create(spoken, voice=vs, speed=speed * (1.08 if emph == 2 else 1), lang="en-us"); a = clean(a)
+            if emph == 2: a = a * 1.3                      # narrator freaking out
             dur = len(a) / SR
             words = text.split()
-            if emph:
+            if emph == 1:
                 chunks.append({"words": [{"w": w, "hl": True} for w in words], "t": round(VO0 + t, 3), "emph": True})
             else:
                 groups, cur = [], []
