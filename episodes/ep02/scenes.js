@@ -98,27 +98,43 @@ S.push((t, D, sc) => {
   if (t < tw) setCam(V(-0.45, 2.0, -0.85), V(-1.0, 0.8, -2.95), 52);
   else setCam(V(-1.05, 2.25, -2.45), V(-1.8, 0.95, -3.55), lerp(42, 32, eio(seg(t, tw, D))));
 });
-// 6 So you sit on his face. Perfect!
+// 6 So you sit on his face. Perfect!  (side view: jump -> land on his face -> he flails)
 S.push((t, D, sc) => {
   glass.visible = false; plugs.forEach(p => p.visible = true);
-  const hp = headPos();
-  const j = eio(seg(t, 0.1, 0.6));
-  cat.g.position.copy(vl(V(-2.32, 0.745, -3.45), V(hp.x, hp.y + 0.2, hp.z), j)); cat.g.position.y += Math.sin(j * Math.PI) * 0.3;
-  cat.g.rotation.y = 0; cat.body.scale.set(1.05, 0.85, 1.15); cat.head.position.y = 0.66;
-  human.arms.forEach((a, i) => a.rotation.set(-1.2 + Math.sin(t * 14 + i) * 0.4, 0, (i ? -1 : 1) * 0.6));
-  if (t > ct(sc, 'Perfect!') - 0.1) { cat.eyes.forEach(e => e.scale.set(1, 0.45, 1)); cat.head.rotation.z = 0.12; }
-  setCam(V(-0.5, 2.7, -1.7), V(-1.75, 1.1, -3.4), 46);
+  const FACE = V(-1.8, 1.2, -3.62);
+  const j = seg(t, 0.15, 0.6);
+  if (t < 0.15) { cat.g.position.set(-2.32, 0.745, -3.45); cat.body.scale.set(0.95, 1.0, 1); }
+  else { const p = vl(V(-2.32, 0.745, -3.45), FACE, eio(j)); p.y += Math.sin(j * Math.PI) * 0.45; cat.g.position.copy(p); }
+  cat.g.rotation.set(0, Math.PI / 2, 0);
+  const land = seg(t, 0.6, 0.8); const sq = land > 0 && land < 1 ? Math.sin(land * Math.PI) * 0.18 : 0;
+  if (t >= 0.6) { cat.body.scale.set(1.05 + sq, 0.85 - sq, 1.15 + sq); cat.head.position.y = 0.66 - sq * 0.3; }
+  cat.tail.rotation.y = Math.sin(t * 5) * 0.5;
+  if (t > 0.6) {  // muffled human flails
+    human.arms.forEach((a, i) => a.rotation.set(-2.0 + Math.sin(t * 16 + i * 1.7) * 0.6, 0, (i ? -1 : 1) * (0.5 + Math.sin(t * 13 + i) * 0.3)));
+    human.top.rotation.z = Math.sin(t * 20) * 0.04;
+  }
+  if (t > ct(sc, 'Perfect!') - 0.1) { cat.eyes.forEach(e => e.scale.set(1, 0.45, 1)); cat.head.rotation.z = 0.15; cat.brows.forEach(b => b.visible = true); }
+  setCam(V(0.55, 2.15, -2.35), V(-1.8, 1.0, -3.45), 44);
 });
-// 7 But he rolls over. Now you're the pillow.
-S.push((t, D) => {
+// 7 But he rolls over. Now you're the pillow.  (he rolls onto his side, his head squashes the cat into the pillow)
+S.push((t, D, sc) => {
   plugs.forEach(p => p.visible = true);
   const r = eio(seg(t, 0.2, 0.9));
-  human.top.rotation.y = -r * Math.PI / 2;
-  const hp = headPos();
-  cat.g.position.set(-1.98, 0.75, -3.6); cat.g.rotation.set(0, 0.3, 0);
-  cat.body.scale.set(1.15, lerp(1.15, 0.55, r), 1.15); cat.head.position.y = lerp(0.74, 0.5, r);
+  human.top.rotation.y = r * Math.PI / 2;           // roll onto his side, facing the camera
+  human.g.position.y = 0.05 + r * 0.32;               // head ends up resting on the cat
+  human.mouth.scale.set(lerp(1, 1.8, r), 1, 1);       // content little smile
+  const sl = eio(seg(t, 0.2, 0.7));
+  cat.g.position.copy(vl(V(-1.8, 1.2, -3.62), V(-1.8, 0.93, -3.62), sl));
+  cat.g.rotation.set(0, Math.PI / 2, 0);
+  cat.body.scale.set(lerp(1.05, 1.5, r), lerp(0.85, 0.3, r), lerp(1.15, 1.4, r));
+  cat.head.position.set(0, lerp(0.66, 0.2, r), lerp(0.03, 0.36, r));
+  cat.head.scale.set(1, lerp(1, 0.8, r), 1);
   cat.eyes.forEach(e => e.scale.setScalar(lerp(1, 1.6, r)));
-  setCam(V(-0.6, 2.5, -2.0), V(-1.75, 0.95, -3.4), 44);
+  cat.tail.rotation.y = Math.sin(t * 9) * 0.6 * r;     // only the tail can still move
+  if (r > 0.95) OV.zzz = 'human';
+  const tp = ct(sc, 'Now');
+  if (t < tp) setCam(V(0.55, 2.15, -2.35), V(-1.8, 1.0, -3.45), 44);
+  else setCam(vl(V(0.2, 1.75, -2.6), V(-0.15, 1.6, -2.8), eio(seg(t, tp, D))), V(-1.8, 1.05, -3.6), 40);
 });
 // 8 So you push the lamp. The clock. And the entire bookshelf. Much better.
 S.push((t, D, sc) => {
