@@ -3,30 +3,31 @@
  "voice": "am_adam",
  "speed": 1.12,
  "pronounce": {
-  "5 a.m.": "5am"
+  "5 a.m.": "5am",
+  "f***ing": "fucking"
  },
  "highlight": [
+  "5",
+  "blanket",
+  "bookshelf.",
+  "bowl!",
+  "catches",
+  "clock.",
+  "closed!",
+  "drop",
+  "ear.",
+  "f***ing",
+  "face.",
+  "floor!",
+  "food",
+  "head!",
+  "lamp.",
+  "moves",
+  "pillow!",
+  "rolls",
   "starving.",
   "wake",
-  "ear.",
-  "blanket",
-  "head!",
-  "water",
-  "catches",
-  "closed!",
-  "face.",
-  "rolls",
-  "pillow!",
-  "lamp.",
-  "clock.",
-  "bookshelf.",
-  "floor!",
-  "bowl!",
-  "food",
-  "5",
-  "drop",
-  "wake",
-  "moves"
+  "water"
  ],
  "beat_mute": [],
  "clips": {
@@ -85,16 +86,7 @@
   {
    "segs": [
     [
-     "And he",
-     0,
-     0.02
-    ],
-    {
-     "clip": "bleep",
-     "gap": 0.02
-    },
-    [
-     "pulls the blanket over his head.",
+     "And he f***ing pulls the blanket over his head.",
      0,
      0.6
     ]
@@ -113,16 +105,7 @@
   {
    "segs": [
     [
-     "And he",
-     0,
-     0.02
-    ],
-    {
-     "clip": "bleep",
-     "gap": 0.02
-    },
-    [
-     "catches it?",
+     "And he f***ing catches it?",
      0,
      0.25
     ],
