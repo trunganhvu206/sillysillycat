@@ -1,0 +1,191 @@
+{
+ "gain_db": -2.3,
+ "source": "Fish Audio S3 Pro (Plus plan, 2026-12-04 02:02), voice 'Deep voice' (C / safe to use)",
+ "scenes": [
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 0,
+   "to": 2.36,
+   "phrases": [
+    [
+     "It's 5 a.m.",
+     0.03,
+     0.87
+    ],
+    [
+     "You're starving.",
+     1.36,
+     2.06
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 3.01,
+   "to": 4.17,
+   "phrases": [
+    [
+     "He won't wake up.",
+     3.09,
+     3.87
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 4.32,
+   "to": 5.87,
+   "phrases": [
+    [
+     "So you meow in his ear.",
+     4.4,
+     5.57
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 6.01,
+   "to": 8.14,
+   "phrases": [
+    [
+     "And he pulls the blanket over his head.",
+     6.09,
+     7.84
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 8.28,
+   "to": 10.7,
+   "phrases": [
+    [
+     "So you knock his water off the nightstand.",
+     8.36,
+     10.4
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 10.76,
+   "to": 14.4,
+   "phrases": [
+    [
+     "And he",
+     10.84,
+     11.05
+    ],
+    [
+     "f***ing catches it?",
+     11.24,
+     12.37
+    ],
+    [
+     "With his eyes closed?",
+     12.76,
+     14.1
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 14.67,
+   "to": 16.41,
+   "phrases": [
+    [
+     "So you sit on his face.",
+     14.75,
+     16.11
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 16.39,
+   "to": 20.62,
+   "phrases": [
+    [
+     "And he rolls over?",
+     16.47,
+     17.69
+    ],
+    [
+     "Now you're the pillow.",
+     19.13,
+     20.32
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 21.0,
+   "to": 27.89,
+   "phrases": [
+    [
+     "So you drop the lamp on him.",
+     21.08,
+     22.47
+    ],
+    [
+     "The clock.",
+     23.18,
+     23.92
+    ],
+    [
+     "The entire bookshelf.",
+     24.29,
+     25.85
+    ],
+    [
+     "And he doesn't even wake up?",
+     26.19,
+     27.59
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 28.02,
+   "to": 29.82,
+   "phrases": [
+    [
+     "He just moves to the floor.",
+     28.1,
+     29.52
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 29.68,
+   "to": 33.2,
+   "phrases": [
+    [
+     "Next to your bowl.",
+     29.76,
+     30.79
+    ],
+    [
+     "With the food bag under his pillow.",
+     31.05,
+     32.9
+    ]
+   ]
+  },
+  {
+   "src": "vo_src/ep02_fish_s3pro_plus.wav",
+   "from": 33.37,
+   "to": 35.17,
+   "phrases": [
+    [
+     "Until 5 a.m.",
+     33.45,
+     34.87
+    ]
+   ],
+   "extra": 0.6
+  }
+ ]
+}
