@@ -1,1 +1,3 @@
 ep,platform,posted_at,snapshot_at,age_days,views,reach,likes,comments,shares,saves,avg_watch_s,retention_pct,view_rate_pct,skip_rate_pct,length_s,source,url
+01,instagram,2026-12-01T23:37:08Z,2026-12-03T06:50:00Z,1.3,212,157,4,0,0,0,17.309,,65.8,34.2,37.33,metricool,https://www.instagram.com/reel/DgbLKc3BXsY/
+01,youtube,2026-12-01T23:36:47Z,2026-12-03T06:50:00Z,1.3,884,,10,1,,,,,,,37.33,buffer,https://www.youtube.com/watch?v=mnG_U3Yx1vs

@@ -1,0 +1,57 @@
+{
+ "title": "So You're a Cat… and It's Your Box 📦😼 #shorts",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "pronounce": {
+  "f***ing": "fucking"
+ },
+ "highlight": [
+  "box.",
+  "yours",
+  "recycle",
+  "sit",
+  "f***ing",
+  "tips",
+  "flat.",
+  "flat",
+  "pulls",
+  "tablecloth.",
+  "dive",
+  "recycling",
+  "pours",
+  "bed.",
+  "200",
+  "dollar",
+  "box?",
+  "folds",
+  "too.",
+  "want"
+ ],
+ "beat_mute": [],
+ "clips": {
+  "meow": {
+   "text": "Meeeow!",
+   "voice": "af_bella",
+   "speed": 0.9,
+   "filter": "rubberband=pitch=1.5,volume=1.6"
+  }
+ },
+ "scenes": [
+  {"segs": [["A new box.", 0, 0.15], ["It's yours now.", 0, 0.5]]},
+  {"segs": [["But he wants to recycle it.", 0, 0.5]]},
+  {"segs": [["So you sit in it.", 0, 0.45]], "extra": 0.3},
+  {"segs": [["And he f***ing tips you out.", 0, 0.25], ["And folds it flat.", 0, 0.6]]},
+  {"segs": [["So you sit on the flat box.", 0, 0.45]], "extra": 0.3},
+  {"segs": [["And he f***ing pulls it out from under you?", 0, 0.25], ["Like a tablecloth.", 0, 0.6]]},
+  {"segs": [["So you dive into the recycling bin.", 0, 0.45]], "extra": 0.3},
+  {"segs": [["And he f***ing pours you out onto the bed.", 0, 0.6]]},
+  {"segs": [["Then he buys you a 200 dollar bed.", 0, 0.5]], "extra": 0.2},
+  {"segs": [["It comes in a box?", 0, 0.7]]},
+  {"segs": [["And he f***ing folds that one too.", 0, 0.7]]},
+  {"segs": [["You just want the box.", 0, 1.0]]}
+ ],
+ "caption": "A new box shows up. It's yours, obviously. He tipped you out, folded it, pulled it from under you and emptied the recycling bin onto the bed. Then he bought a $200 bed that came in a box. 📦😾\nSend this to someone whose cat ignores the expensive bed.\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #catlife #brainrot #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels",
+ "hook_card": "MY BOX. NOT RECYCLING."
+}
