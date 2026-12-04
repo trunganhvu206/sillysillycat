@@ -1,0 +1,64 @@
+{
+ "title": "So You're a Cat… and He's on a Zoom Call 💻😼 #shorts",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "pronounce": {
+  "f***ing": "fucking"
+ },
+ "highlight": [
+  "9",
+  "attention.",
+  "call",
+  "boss.",
+  "keyboard.",
+  "f***ing",
+  "moves",
+  "laptop.",
+  "without",
+  "holds",
+  "camera.",
+  "hand!",
+  "coffee",
+  "lap.",
+  "stands",
+  "boxers!",
+  "camera!",
+  "finally",
+  "boss's",
+  "cat",
+  "aww."
+ ],
+ "beat_mute": [],
+ "clips": {
+  "meow": {
+   "text": "Meeeow!",
+   "voice": "af_bella",
+   "speed": 0.9,
+   "filter": "rubberband=pitch=1.5,volume=1.6"
+  },
+  "scream": {
+   "text": "Aaah!",
+   "voice": "am_adam",
+   "speed": 1.0,
+   "filter": "rubberband=pitch=1.25,volume=2.2,asoftclip=type=tanh"
+  }
+ },
+ "scenes": [
+  {"segs": [["9 a.m.", 0, 0.15], ["You just want attention.", 0, 0.5]]},
+  {"segs": [["But he's on a call with his boss.", 0, 0.5]]},
+  {"segs": [["So you walk across the keyboard.", 0, 0.45]], "extra": 0.3},
+  {"segs": [["And he f***ing moves the laptop.", 2, 0.2], ["Without looking.", 0, 0.6]]},
+  {"segs": [["So you sit on the laptop.", 0, 0.45]], "extra": 0.4},
+  {"segs": [["And he f***ing holds you off camera.", 2, 0.2], ["With one hand!", 2, 0.6]]},
+  {"segs": [["So you knock his coffee into his lap.", 0, 0.45]], "extra": 0.3},
+  {"segs": [{"clip": "scream", "gap": 0.1}, ["And he f***ing stands up.", 2, 0.15], ["In his boxers!", 2, 0.15], ["On camera!", 2, 0.6]]},
+  {"segs": [["Now he finally looks at you.", 0, 0.6]], "extra": 0.3},
+  {"segs": [["Then the boss's cat walks into the call.", 0, 0.5]]},
+  {"segs": [["And he f***ing says, aww.", 2, 0.7]]},
+  {"segs": [["You just want attention.", 0, 1.0]]}
+ ],
+ "caption": "9 a.m. You just want attention. He's on a call with his boss. Keyboard, laptop, coffee, boxers on camera... and he still picked the boss's cat. 💻😾\nSend this to someone who works from home with a cat.\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #workfromhome #brainrot #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #workfromhome #brainrot #catreels",
+ "hook_card": "9 A.M. VS HIS BOSS"
+}
