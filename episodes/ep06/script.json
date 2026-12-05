@@ -1,0 +1,56 @@
+{
+ "title": "So You're a Cat… vs the Red Dot 🔴😼 #shorts",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "pronounce": {
+  "f***ing": "fucking"
+ },
+ "highlight": [
+  "10",
+  "red",
+  "dot.",
+  "running.",
+  "curtains.",
+  "f***ing",
+  "ceiling!",
+  "launch",
+  "bookshelf.",
+  "face!",
+  "attack",
+  "face.",
+  "drops",
+  "laser.",
+  "got",
+  "gone.",
+  "Forever.",
+  "head!",
+  "second",
+  "laser!"
+ ],
+ "beat_mute": [],
+ "clips": {
+  "scream": {
+   "text": "Aaah!",
+   "voice": "am_adam",
+   "speed": 1.0,
+   "filter": "rubberband=pitch=1.25,volume=2.2,asoftclip=type=tanh"
+  }
+ },
+ "scenes": [
+  {"segs": [["10 p.m.", 0, 0.15], ["You just want the red dot.", 0, 0.5]]},
+  {"segs": [["But it won't stop running.", 0, 0.5]], "extra": 0.3},
+  {"segs": [["So you climb the curtains.", 0, 0.45]], "extra": 0.4},
+  {"segs": [["And it f***ing jumps to the ceiling!", 2, 0.6]]},
+  {"segs": [["So you launch off the bookshelf.", 0, 0.45]], "extra": 0.4},
+  {"segs": [["And it f***ing lands on his face!", 2, 0.5]]},
+  {"segs": [["So you attack his face.", 0, 0.4]], "extra": 0.3},
+  {"segs": [{"clip": "scream", "gap": 0.1}, ["He drops the laser.", 0, 0.2], ["You got it!", 0, 0.5]]},
+  {"segs": [["Now the dot is gone.", 0, 0.2], ["Forever.", 0, 0.6]]},
+  {"segs": [["Then it f***ing appears on your head!", 2, 0.2], ["He has a second laser!", 2, 0.6]]},
+  {"segs": [["You just want the red dot.", 0, 1.0]]}
+ ],
+ "caption": "10 p.m. You just want the red dot. Curtains, ceiling, his face... you finally get the laser. He has 2. 🔴😾\nSend this to someone whose cat would lose this war every night.\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #laserpointer #brainrot #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #laserpointer #brainrot #catreels",
+ "hook_card": "YOU VS THE RED DOT"
+}
