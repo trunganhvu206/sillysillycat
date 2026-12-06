@@ -1,0 +1,163 @@
+{
+ "title": "So You're a Cat… vs the Closed Door 🚪😼 #shorts",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "pronounce": {
+  "f***ing": "fucking"
+ },
+ "highlight": [
+  "7",
+  "in.",
+  "won't",
+  "door.",
+  "scratch",
+  "f***ing",
+  "music",
+  "up!",
+  "paw",
+  "under",
+  "towel!",
+  "scream",
+  "keyhole.",
+  "opens",
+  "door!",
+  "sniff.",
+  "straight",
+  "out.",
+  "closes."
+ ],
+ "beat_mute": [],
+ "clips": {
+  "yowl": {
+   "text": "Meeeeoooow!",
+   "voice": "am_adam",
+   "speed": 0.8,
+   "filter": "rubberband=pitch=1.55,volume=2.4,asoftclip=type=tanh,aecho=0.8:0.4:40:0.25",
+   "caption": "Meeeow!"
+  }
+ },
+ "scenes": [
+  {
+   "segs": [
+    [
+     "7 a.m.",
+     0,
+     0.15
+    ],
+    [
+     "You need in.",
+     0,
+     0.25
+    ],
+    [
+     "He won't open the door.",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you scratch the door.",
+     0,
+     0.45
+    ]
+   ],
+   "extra": 0.5
+  },
+  {
+   "segs": [
+    [
+     "And he f***ing turns the music up!",
+     2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you slide your paw under it.",
+     0,
+     0.45
+    ]
+   ],
+   "extra": 0.4
+  },
+  {
+   "segs": [
+    [
+     "And he f***ing blocks it with a towel!",
+     2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "So you scream through the keyhole.",
+     0,
+     0.15
+    ],
+    {
+     "clip": "yowl",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "segs": [
+    [
+     "And he f***ing opens the door!",
+     2,
+     0.5
+    ]
+   ],
+   "extra": 0.2
+  },
+  {
+   "segs": [
+    [
+     "You walk in.",
+     0,
+     0.3
+    ],
+    [
+     "You sniff.",
+     0,
+     0.45
+    ],
+    [
+     "And walk straight out.",
+     0,
+     0.5
+    ]
+   ],
+   "extra": 0.3
+  },
+  {
+   "segs": [
+    [
+     "The door closes.",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "segs": [
+    [
+     "You need in.",
+     0,
+     1.1
+    ]
+   ]
+  }
+ ],
+ "caption": "7 a.m. and you need in the bathroom. You scratch, you shove a paw under the door, you scream at the keyhole for 10 minutes... he finally opens it. You sniff once and you're out. 🚪😾\nSend this to someone whose cat does this every single morning.\nNew episode every day.",
+ "hashtags_youtube": "#cat #funnycats #catlife #brainrot #shorts",
+ "hashtags_instagram": "#cat #catsofinstagram #funnycats #catlife #brainrot #catreels",
+ "hook_card": "7 A.M. VS CLOSED DOOR"
+}
