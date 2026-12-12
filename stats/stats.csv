@@ -46,3 +46,9 @@ ep,platform,posted_at,snapshot_at,age_days,views,reach,likes,comments,shares,sav
 11,instagram,2026-12-10T21:03:29Z,2026-12-12T05:05:00Z,1.3,2358,1575,80,1,24,4,16.5,,,,28.40,buffer,
 09,instagram,2026-12-08T21:02:52Z,2026-12-12T05:05:00Z,3.3,1624,1157,65,0,9,1,15.93,,,,29.33,buffer,
 05,instagram,2026-12-04T21:02:43Z,2026-12-12T05:05:00Z,7.3,1547,1105,67,0,11,4,15.42,,,,32.49,buffer,
+12,instagram,2026-12-11T21:02:18Z,2026-12-12T22:37:00Z,1.1,2271,1610,128,0,19,5,13.988,,66.5,33.5,28.80,metricool,https://www.instagram.com/reel/Dg0pb8TB-lj/
+10,instagram,2026-12-09T21:03:35Z,2026-12-12T22:37:00Z,3.1,1590,1135,66,0,3,3,13.305,,62.0,38.0,28.07,metricool,https://www.instagram.com/reel/Dgvf3YvpYdv/
+06,instagram,2026-12-05T21:02:39Z,2026-12-12T22:37:00Z,7.1,1485,1086,43,0,4,4,16.134,,68.5,31.5,28.07,metricool,https://www.instagram.com/reel/DglMpkKgjqZ/
+11,youtube,2026-12-10T22:01:18Z,2026-12-12T08:15:03Z,1.4,1753,,17,0,,,,,,,28.40,buffer,
+09,youtube,2026-12-08T22:01:26Z,2026-12-12T08:15:03Z,3.4,1296,,11,0,,,,,,,29.33,buffer,
+05,youtube,2026-12-04T22:01:17Z,2026-12-12T08:15:03Z,7.4,892,,8,1,,,,,,,32.49,buffer,
