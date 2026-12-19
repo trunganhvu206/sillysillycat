@@ -86,3 +86,9 @@ ep,platform,posted_at,snapshot_at,age_days,views,reach,likes,comments,shares,sav
 16,instagram,2026-12-15T21:03:02Z,2026-12-19T07:00:00Z,3.4,1539,1222,77,0,8,0,11.142,,58.9,41.1,29.23,metricool,https://www.instagram.com/reel/Dg-8mYdh3ib/
 12,instagram,2026-12-11T21:02:18Z,2026-12-19T07:00:00Z,7.4,2589,1830,145,0,21,6,13.937,,65.9,34.1,28.80,metricool,https://www.instagram.com/reel/Dg0pb8TB-lj/
 12,youtube,2026-12-11T22:01:15Z,2026-12-19T07:00:00Z,7.4,1424,,19,0,,,,,,,28.80,buffer,
+19,instagram,2026-12-18T21:03:41Z,2026-12-19T22:37:00Z,1.1,578,428,6,0,3,0,13.476,,54.6,45.4,38.29,metricool,https://www.instagram.com/reel/DhGrGuXhcdO/
+17,instagram,2026-12-16T21:04:09Z,2026-12-19T22:37:00Z,3.1,338,281,3,0,2,1,8.867,,48.9,51.1,30.70,metricool,https://www.instagram.com/reel/DhBhkpLhlVS/
+17,youtube,2026-12-16T22:01:44Z,2026-12-19T22:37:00Z,3.0,1003,,9,0,,,,,,,30.70,buffer,
+13,instagram,2026-12-12T21:01:57Z,2026-12-19T22:37:00Z,7.1,1686,1207,74,0,11,6,12.809,,62.9,37.1,28.67,metricool,https://www.instagram.com/reel/Dg3OJ0xhNJd/
+13,youtube,2026-12-12T22:01:06Z,2026-12-19T22:37:00Z,7.0,1274,,11,0,,,,,,,28.67,buffer,
+14,youtube,2026-12-13T22:01:13Z,2026-12-19T22:37:00Z,6.0,1501,,26,2,,,,,,,30.80,buffer,
