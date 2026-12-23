@@ -1,16 +1,52 @@
 [
- {"icon": "🌍 💥", "label": "DOOMSDAY", "red": true},
- {"icon": "🚰 ❌", "label": "NO WATER"},
- {"icon": "💧 ⏳", "label": "~3 DAYS", "small": "how long you last without water", "red": true},
- {"icon": "🏠 🤫", "label": "150 L HIDDEN"},
- {"icon": "TANK", "label": "WATER HEATER", "small": "about 40 gallons"},
- {"icon": "🔌 🔥", "label": "POWER / GAS OFF", "red": true},
- {"icon": "🔧", "label": "CLOSE MAIN VALVE"},
- {"icon": "🌡️ 🪣", "label": "COOL, THEN DRAIN", "small": "from the tap at the bottom"},
- {"icon": "🚽 🚫", "label": "FLUSHING ONLY", "red": true},
- {"icon": "🍲 🔥", "label": "BOIL 1 MINUTE", "small": "a full rolling boil"},
- {"icon": "🧴 💧", "label": "2 DROPS / 1 LITER", "small": "plain, unscented bleach"},
- {"icon": "⏱️", "label": "WAIT 30 MIN"},
- {"icon": "🧑 💧", "label": "4 L / PERSON / DAY", "small": "store it before you need it"},
- {"icon": "👆 ☢️", "label": "TIP #2 TOMORROW"}
+ {
+  "icon": "🍿 🙈",
+  "label": "DON'T GO IN BLIND",
+  "red": true
+ },
+ {
+  "icon": "🎭 🟢",
+  "label": "VILLAIN: DOCTOR DOOM",
+  "red": true
+ },
+ {
+  "icon": "🦾 🔄 🎭",
+  "label": "ROBERT DOWNEY JR.",
+  "small": "yes, the Iron Man guy"
+ },
+ {
+  "icon": "🌍 💥 🌍",
+  "label": "INCURSIONS",
+  "small": "universes crashing into each other",
+  "red": true
+ },
+ {
+  "icon": "4️⃣ 🚀",
+  "label": "FANTASTIC FOUR",
+  "small": "from their own universe"
+ },
+ {
+  "icon": "👶 🎭",
+  "label": "DOOM MET THEIR BABY",
+  "small": "end of First Steps",
+  "red": true
+ },
+ {
+  "icon": "⚡ 🛡️",
+  "label": "\"THE NEW AVENGERS\"",
+  "small": "the Thunderbolts got renamed"
+ },
+ {
+  "icon": "🧬 🧲",
+  "label": "ORIGINAL X-MEN",
+  "small": "back from the old movies"
+ },
+ {
+  "icon": "📺 📝",
+  "label": "HOMEWORK: 5 TITLES"
+ },
+ {
+  "icon": "👆 🌌",
+  "label": "PART 2 TOMORROW"
+ }
 ]

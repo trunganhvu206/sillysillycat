@@ -1,8 +1,8 @@
-# Before Doomsday · Tip #1: Water
+# Before Doomsday · Part 1: 5 things to know before Avengers: Doomsday (no spoilers)
 
 | Platform | Title / first line | Caption | Hashtags |
 |---|---|---|---|
-| YouTube Shorts | The tap just died. Now what? 💧☢️ #shorts | The world ended and the water's off. Your water heater is hiding about 150 liters. Turn off its power or gas, close the main valve, let it cool, drain the bottom tap. Dirty water: boil 1 full minute, or 2 drops of plain unscented bleach per liter and wait 30 minutes. Store 4 L per person per day. Tip #2 tomorrow. | #survival #doomsday #prepping #lifehacks #shorts |
-| Instagram Reels | The tap just died. Now what? 💧☢️ | (same caption) + "Save this before you need it." | #survival #doomsday #prepping #emergencyprep #lifehacks #survivaltips |
+| YouTube Shorts | Don't Watch Avengers: Doomsday Blind 🍿 #shorts | 5 things to know before Avengers: Doomsday, zero spoilers. Doom is RDJ, universes are colliding, the Fantastic Four are here, the Thunderbolts are "the New Avengers" and the original X-Men are back. Homework: Endgame, Loki, Multiverse of Madness, Thunderbolts*, The Fantastic Four: First Steps. Part 2 tomorrow. | #avengersdoomsday #marvel #mcu #doctordoom #shorts |
+| Instagram Reels | Don't watch Avengers: Doomsday blind 🍿 | (same caption) + "Send this to the friend you're seeing it with." | #avengersdoomsday #marvel #mcu #doctordoom #fantasticfour #xmen |
 
-Sources: CDC "How to Make Water Safe in an Emergency" (boil 1 min, 3 min above 6,500 ft; 2 drops 5–9% bleach per liter, wait 30 min), Ready.gov "Determine Water Needs" (≥1 gallon ≈ 4 L per person per day), Utah Be Ready "Other Sources of Water" (water heater ~40 gal; shut water main and gas/power, let cool, drain from bottom; toilet tank not for drinking).
+Facts checked against: Marvel's pre-Doomsday watch list (We Are The Mighty summary), The Ringer watch guide (Dec 4, 2026), reviews naming Russo brothers + Robert Downey Jr. as Doom, ABC7 opening-weekend report (in theaters since Dec 18, 2026). No Marvel logos, artwork or characters drawn: emoji + text only.

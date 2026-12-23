@@ -87,13 +87,14 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #1207
 for k, (x, y0, r, sp) in enumerate(embers):
     H.append(f'<div class="ember" id="em{k}" style="left:{x:.0f}px;top:1900px;width:{r:.0f}px;height:{r:.0f}px"></div>')
 H.append('</div>')
-H.append(f'<div id="hzw" class="clip" data-start="0" data-duration="{END}" data-track-index="1"><div id="hazard"></div><div id="hdr">BEFORE DOOMSDAY <b>· TIP #{META["n"]}</b></div></div>')
-H.append(f'<div id="hookc" class="clip" data-start="0" data-duration="1.7" data-track-index="2"><div id="hook"><span>{html.escape(META["hook_card"])}</span></div></div>')
+H.append(f'<div id="hzw" class="clip" data-start="0" data-duration="{END}" data-track-index="1"><div id="hazard"></div><div id="hdr">BEFORE DOOMSDAY <b>· PART {META["n"]}</b></div></div>')
+H.append(f'<div id="hookc" class="clip" data-start="0" data-duration="{TL[1]['start']:.3f}" data-track-index="2"><div id="hook"><span>{html.escape(META["hook_card"])}</span></div></div>')
 for i, (line, b) in enumerate(zip(TL, BEATS)):
     s = line['start'] if i else 0; e = TL[i + 1]['start'] if i + 1 < len(TL) else END
     icon = '<div id="tank"><i></i></div>' if b['icon'] == 'TANK' else ''.join(f'<span>{c}</span>' for c in b['icon'].split())
     lab = f'<div class="label{" red" if b.get("red") else ""}" id="lb{i}"><span>{html.escape(b["label"])}</span>' + (f'<small>{html.escape(b["small"])}</small>' if b.get('small') else '') + '</div>'
     top = ' style="top:610px;font-size:210px"' if i == 0 else ''
+    if i and len(b['icon'].split()) >= 3: top = ' style="top:500px;font-size:210px"'
     H.append(f'<div class="beat clip" id="bt{i}" data-start="{s:.3f}" data-duration="{e - s:.3f}" data-track-index="3"><div class="icon" id="ic{i}"{top}>{icon}</div>{lab}</div>')
 for k, (s, d, g) in enumerate(caps):
     txt = ' '.join(f'<i>{html.escape(w)}</i>' if w.lower().strip('.,:?!') in HL or w.lower() in HL else html.escape(w) for w in g)

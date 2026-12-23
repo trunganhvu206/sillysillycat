@@ -1,16 +1,12 @@
 [
- ["The world just ended.", 0.25],
- ["And the tap just went dry.", 0.35],
- ["You've got about 3 days without water.", 0.4],
- ["Good news: your house is hiding 150 liters.", 0.3],
- ["In the water heater.", 0.45],
- ["Turn off its power or gas first.", 0.25],
- ["Close the main water valve.", 0.25],
- ["Let it cool, then drain the bottom tap.", 0.45],
- ["Don't drink from the toilet tank. That's for flushing.", 0.45],
- ["Dirty water? Boil it for one full minute.", 0.35],
- ["No fire? Two drops of plain bleach per liter.", 0.2],
- ["Wait 30 minutes.", 0.45],
- ["And start now: 4 liters per person, per day.", 0.45],
- ["Follow for tip number 2. Before it's too late.", 0.6]
+ ["Watching Avengers Doomsday? Don't go in blind.", 0.35],
+ ["One. The villain is Doctor Doom.", 0.25],
+ ["Played by Robert Downey Junior. Yes, Iron Man.", 0.45],
+ ["Two. Universes are crashing into each other. Marvel calls it an incursion.", 0.45],
+ ["Three. The Fantastic Four are here, from their own universe.", 0.3],
+ ["And their movie ended with Doom meeting their baby.", 0.45],
+ ["Four. The Thunderbolts got a new name. The New Avengers.", 0.45],
+ ["Five. The original X-Men from the old movies are back.", 0.45],
+ ["Homework: Endgame, Loki, Multiverse of Madness, Thunderbolts, and First Steps.", 0.45],
+ ["Follow for part 2. Before the spoilers find you.", 0.6]
 ]
