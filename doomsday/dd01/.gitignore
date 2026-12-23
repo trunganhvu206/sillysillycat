@@ -1,0 +1,4 @@
+node_modules/
+.hyperframes/
+assets/*.ttf
+assets/voice.wav

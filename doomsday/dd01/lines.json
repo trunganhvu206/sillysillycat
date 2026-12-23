@@ -1,0 +1,16 @@
+[
+ ["The world just ended.", 0.25],
+ ["And the tap just went dry.", 0.35],
+ ["You've got about 3 days without water.", 0.4],
+ ["Good news: your house is hiding 150 liters.", 0.3],
+ ["In the water heater.", 0.45],
+ ["Turn off its power or gas first.", 0.25],
+ ["Close the main water valve.", 0.25],
+ ["Let it cool, then drain the bottom tap.", 0.45],
+ ["Don't drink from the toilet tank. That's for flushing.", 0.45],
+ ["Dirty water? Boil it for one full minute.", 0.35],
+ ["No fire? Two drops of plain bleach per liter.", 0.2],
+ ["Wait 30 minutes.", 0.45],
+ ["And start now: 4 liters per person, per day.", 0.45],
+ ["Follow for tip number 2. Before it's too late.", 0.6]
+]
