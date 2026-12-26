@@ -102,3 +102,16 @@ ep,platform,posted_at,snapshot_at,age_days,views,reach,likes,comments,shares,sav
 15,instagram,2026-12-14T21:04:54Z,2026-12-22T06:50:00Z,7.4,1441,1028,37,0,3,1,15.914,,63.8,36.2,31.47,metricool,https://www.instagram.com/reel/Dg8YB_JS6jW/
 20,youtube,2026-12-19T22:00:51Z,2026-12-21T07:09:23Z,1.4,16,,0,0,,,,,,,36.14,buffer,
 15,youtube,2026-12-14T22:02:04Z,2026-12-21T07:09:23Z,6.4,1452,,11,0,,,,,,,31.47,buffer,
+23,instagram,2026-12-22T21:03:07Z,2026-12-26T22:37:00Z,4.1,1354,1085,36,0,3,0,12.045,,69.1,30.9,26.27,metricool,https://www.instagram.com/reel/DhQ-KcsKR3u/
+22,instagram,2026-12-21T21:03:42Z,2026-12-26T22:37:00Z,5.1,1368,1072,71,0,2,2,12.185,,62.4,37.6,27.90,metricool,https://www.instagram.com/reel/DhOZenNq5tE/
+21,instagram,2026-12-20T21:02:00Z,2026-12-26T22:37:00Z,6.1,1542,1117,47,0,3,0,12.815,,65.9,34.1,26.97,metricool,https://www.instagram.com/reel/DhL0jSmp1iD/
+20,instagram,2026-12-19T21:02:55Z,2026-12-26T22:37:00Z,7.1,1405,1091,56,0,9,3,13.993,,62.7,37.3,36.14,metricool,https://www.instagram.com/reel/DhJPz60BSG4/
+19,instagram,2026-12-18T21:03:41Z,2026-12-26T22:37:00Z,8.1,644,470,8,0,3,0,13.978,,55.5,44.5,38.29,metricool,https://www.instagram.com/reel/DhGrGuXhcdO/
+18,instagram,2026-12-17T21:03:04Z,2026-12-26T22:37:00Z,9.1,336,275,9,0,1,1,11.346,,49.6,50.4,35.10,metricool,https://www.instagram.com/reel/DhEGQ9pB6lV/
+17,instagram,2026-12-16T21:04:09Z,2026-12-26T22:37:00Z,10.1,342,286,3,0,2,2,8.987,,49.5,50.5,30.70,metricool,https://www.instagram.com/reel/DhBhkpLhlVS/
+23,youtube,2026-12-22T22:01:44Z,2026-12-25T23:13:06Z,3.0,1009,,5,0,,,,,,,26.27,buffer,
+22,youtube,2026-12-21T22:01:49Z,2026-12-25T23:13:06Z,4.0,799,,6,0,,,,,,,27.90,buffer,
+21,youtube,2026-12-20T22:01:09Z,2026-12-25T23:13:06Z,5.0,1130,,11,0,,,,,,,26.97,buffer,
+20,youtube,2026-12-19T22:00:51Z,2026-12-25T23:13:06Z,6.1,24,,0,0,,,,,,,36.14,buffer,
+18,youtube,2026-12-17T22:01:53Z,2026-12-25T23:13:06Z,8.0,991,,8,0,,,,,,,35.10,buffer,
+17,youtube,2026-12-16T22:01:44Z,2026-12-25T23:13:06Z,9.0,1010,,9,0,,,,,,,30.70,buffer,
